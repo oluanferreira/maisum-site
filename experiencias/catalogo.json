@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-09T18:07:48.432Z",
+  "updated_at": "2026-11-29T18:40:00Z",
   "city": "Vitória da Conquista",
   "state": "BA",
-  "benefit_count": 27,
-  "partner_count": 20,
+  "benefit_count": 24,
+  "partner_count": 18,
   "items": [
     {
       "id": "6e49ae8e-4f9e-4940-928a-10a535f31f05",
@@ -23,23 +23,6 @@
       "app_url": "https://app.appmaisum.com.br/share/dishes/6e49ae8e-4f9e-4940-928a-10a535f31f05"
     },
     {
-      "id": "6113780f-29ed-461c-9e19-7c89277df45a",
-      "partner": "Canto da Tati - Restaurante & Pizzaria",
-      "name": "Tati Burguer",
-      "category": "comida",
-      "category_label": "Comida e bebida",
-      "description": "Compre um Tati Burguer: pão brioche, hambúrguer, queijo cheddar, alface, tomate, cebola e maionese especial e ganhe outro",
-      "price_cents": 3500,
-      "price_label": "R$ 35,00",
-      "photo": "https://pjewtzlrqtomilpivjai.supabase.co/storage/v1/object/public/restaurant-photos/benefits/6113780f-29ed-461c-9e19-7c89277df45a/1784844234285.png",
-      "address": "Avenida Brumado, 638, Brasil, Vitória da Conquista - BA, CEP 45051000",
-      "rules": [
-        "Ter, Qua, Qui, Sex · 18:00 às 22:00"
-      ],
-      "reuse_days": 365,
-      "app_url": "https://app.appmaisum.com.br/share/dishes/6113780f-29ed-461c-9e19-7c89277df45a"
-    },
-    {
       "id": "2d104280-5b77-4dd2-9b2e-48a8042f5397",
       "partner": "MP RANCH",
       "name": "Picanha na Moita",
@@ -49,30 +32,13 @@
       "price_cents": 15000,
       "price_label": "R$ 150,00",
       "photo": "https://pjewtzlrqtomilpivjai.supabase.co/storage/v1/object/public/dishes-photos/3bc4afc9-1309-4436-a8c0-1f533a476ec7/2d104280-5b77-4dd2-9b2e-48a8042f5397-1780512735288.jpg",
-      "address": "istrito Cabeceira da Jiboia - SN - Povoado do Capinal",
+      "address": "Distrito Cabeceira da Jiboia - SN - Povoado do Capinal",
       "rules": [
         "Dom, Sáb · 11:00 às 23:00",
         "Seg, Ter, Qua, Qui, Sex · 11:00 às 22:00"
       ],
       "reuse_days": 365,
       "app_url": "https://app.appmaisum.com.br/share/dishes/2d104280-5b77-4dd2-9b2e-48a8042f5397"
-    },
-    {
-      "id": "11046635-7008-40bd-b192-8d2a0b73874a",
-      "partner": "Casa Bar e Restaurante",
-      "name": "Peixe Frito em Posta",
-      "category": "comida",
-      "category_label": "Comida e bebida",
-      "description": "Acompanha Arroz, Vinagrete, Farofa e Camarão Alho e Óleo.",
-      "price_cents": 8000,
-      "price_label": "R$ 80,00",
-      "photo": "https://pjewtzlrqtomilpivjai.supabase.co/storage/v1/object/public/restaurant-photos/benefits/11046635-7008-40bd-b192-8d2a0b73874a/1781733931358.jpg?v=1781733932096",
-      "address": "Avenida Juracy Magalhães, 2000, Felícia, Vitória da Conquista - BA, 45055235",
-      "rules": [
-        "Seg, Ter, Qua, Qui · 11:00 às 22:00"
-      ],
-      "reuse_days": 365,
-      "app_url": "https://app.appmaisum.com.br/share/dishes/11046635-7008-40bd-b192-8d2a0b73874a"
     },
     {
       "id": "c7a13cdb-9e76-4faf-9ea0-2975dece1ff3",
@@ -176,23 +142,6 @@
       ],
       "reuse_days": 365,
       "app_url": "https://app.appmaisum.com.br/share/dishes/c14cba97-bcb5-4594-a820-3e0836e97b41"
-    },
-    {
-      "id": "bdbf719a-cfd7-4f36-8ccb-97b8eb973d21",
-      "partner": "Casa Bar e Restaurante",
-      "name": "Isca de Frango",
-      "category": "comida",
-      "category_label": "Comida e bebida",
-      "description": "Acompanhamentos",
-      "price_cents": 4000,
-      "price_label": "R$ 40,00",
-      "photo": "https://pjewtzlrqtomilpivjai.supabase.co/storage/v1/object/public/restaurant-photos/benefits/bdbf719a-cfd7-4f36-8ccb-97b8eb973d21/1781737820337.jpg?v=1781737822688",
-      "address": "Avenida Juracy Magalhães, 2000, Felícia, Vitória da Conquista - BA, 45055235",
-      "rules": [
-        "Seg, Ter, Qua, Qui · 11:00 às 22:00"
-      ],
-      "reuse_days": 365,
-      "app_url": "https://app.appmaisum.com.br/share/dishes/bdbf719a-cfd7-4f36-8ccb-97b8eb973d21"
     },
     {
       "id": "5d44248b-aa5a-40a1-a01e-38da8bd31c94",
@@ -389,16 +338,16 @@
       "name": "Xinxim de bofe",
       "category": "comida",
       "category_label": "Comida e bebida",
-      "description": "Xinxim de bofe com camarão seco e leite de cocô, arroz branco, farofa crocante e vinagrete.",
+      "description": "Xinxim de bofe com camarão seco e leite de coco, arroz branco, farofa crocante e vinagrete.",
       "price_cents": 5400,
       "price_label": "R$ 54,00",
       "photo": "https://pjewtzlrqtomilpivjai.supabase.co/storage/v1/object/public/restaurant-photos/benefits/3dc16b0f-ce60-46c4-bc94-3161c0773fa7/1785296880666.jpg",
       "address": "Rua A, 119, Primavera, Vitória da Conquista - BA, CEP 45012339",
       "rules": [
-        "Sex · 11:30 às 15:30",
-        "Sáb · 09:00 às 15:30",
         "Dom · 11:30 às 16:00",
-        "Qui · 09:00 às 18:00"
+        "Qui · 09:00 às 18:00",
+        "Sex · 11:30 às 15:30",
+        "Sáb · 09:00 às 15:30"
       ],
       "reuse_days": 365,
       "app_url": "https://app.appmaisum.com.br/share/dishes/3dc16b0f-ce60-46c4-bc94-3161c0773fa7"

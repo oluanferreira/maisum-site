@@ -1,4 +1,16 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/parceiros/vitoria-da-conquista/casa-bar-e-restaurante",
+      "destination": "/experiencias",
+      "permanent": false
+    },
+    {
+      "source": "/parceiros/vitoria-da-conquista/canto-da-tati",
+      "destination": "/experiencias",
+      "permanent": false
+    }
+  ]
 }

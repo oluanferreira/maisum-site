@@ -228,3 +228,7 @@
  .how-section .step-footnote{font-size:11px}
 }
 @media(max-width:355px){.header-account{font-size:11px}.hero-promo .hero-price>strong{font-size:32px}.hero-promo .hero-price>span{font-size:10px}}
+
+/* Isa's exact affiliate landing: keep the generic composition untouched. */
+.isa-portrait-loading .hero-art-composition .hero-composition{visibility:hidden}
+.hero-art-composition .hero-composition.hero-composition-isa{clip-path:none;object-fit:contain;object-position:center}

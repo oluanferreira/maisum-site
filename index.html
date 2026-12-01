@@ -9,7 +9,18 @@
  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
  <link rel="preload" href="/links/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
  <link rel="preload" href="/links/fonts/cormorant-italic.woff2" as="font" type="font/woff2" crossorigin>
- <link rel="preload" href="/oficial/assets/leo-gastronomia-v2.webp" as="image">
+ <script>
+  (() => {
+    const values = new URLSearchParams(location.search).getAll('affiliate');
+    const isa = location.pathname === '/' && values.length === 1 && values[0] === '6uzVSfpi';
+    if (isa) document.documentElement.classList.add('isa-portrait-loading');
+    const preload = document.createElement('link');
+    preload.rel = 'preload'; preload.as = 'image';
+    preload.href = isa ? '/oficial/assets/isa-gastronomia-v1.webp' : '/oficial/assets/leo-gastronomia-v2.webp';
+    document.head.appendChild(preload);
+  })();
+ </script>
+ <noscript><link rel="preload" href="/oficial/assets/leo-gastronomia-v2.webp" as="image"></noscript>
  <link rel="stylesheet" href="/oficial/site.css"><script src="/oficial/site.js" defer></script>
  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://appmaisum.com.br/#organization","name":"+UM","url":"https://appmaisum.com.br/","logo":"https://appmaisum.com.br/favicon.svg","sameAs":["https://www.instagram.com/maisum.vca/"]},{"@type":"WebSite","@id":"https://appmaisum.com.br/#website","name":"+UM","url":"https://appmaisum.com.br/","inLanguage":"pt-BR","publisher":{"@id":"https://appmaisum.com.br/#organization"}}]}</script>
 </head>

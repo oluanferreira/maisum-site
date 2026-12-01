@@ -10,6 +10,23 @@
       }
     });
   }
+  // The portrait is a visual-only campaign variant, not an attribution rule.
+  if (location.pathname === '/' && values.length === 1 && values[0] === '6uzVSfpi') {
+    const portrait = document.querySelector('.hero-art-composition .hero-composition');
+    if (portrait) {
+      const isa = new Image();
+      isa.onload = () => {
+        portrait.src = '/oficial/assets/isa-gastronomia-v1.webp';
+        portrait.alt = 'Isadora Coqueiro, criadora de conteúdo e afiliada do +UM';
+        portrait.classList.add('hero-composition-isa');
+        document.documentElement.classList.remove('isa-portrait-loading');
+      };
+      isa.onerror = () => document.documentElement.classList.remove('isa-portrait-loading');
+      isa.src = '/oficial/assets/isa-gastronomia-v1.webp';
+    } else {
+      document.documentElement.classList.remove('isa-portrait-loading');
+    }
+  }
   const observer = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
     entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); } });
   }, { threshold: 0.07 }) : null;

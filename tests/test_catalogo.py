@@ -39,7 +39,7 @@ class CatalogContract(unittest.TestCase):
   text=html.unescape(re.sub('<[^>]+>',' ',self.page))
   for required in ['24','experiências','24 benefícios','NATAL +UM','O Papai Noel do +UM','R$ 97,99','12 meses','taxa incluída','Renovação anual','por estabelecimento, não por prato','todo o cardápio']:self.assertIn(required,text)
   self.assertNotIn('24 experiências',text)
-  self.assertNotIn('Catálogo revisado em',text)
+  self.assertIn('Informações de referência de 29/11/2026',text)
   self.assertNotIn('20 parceiros',text)
   self.assertIn('benefícios gastronômicos',text)
   self.assertIn('cadastrados',text)

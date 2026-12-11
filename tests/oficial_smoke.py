@@ -54,8 +54,8 @@ with sync_playwright() as p:
   assert page.locator('.hero-art img[src*="acai-sorvete"]').count()==0
   assert page.locator('.hero-food-table img').evaluate('(img)=>getComputedStyle(img).objectFit==="contain"')
   assert page.locator('.hero-promo').count()==1
-  assert page.locator('.hero-promo-top img').get_attribute('src')=='/links/assets/black-friday-3d.webp'
-  assert page.locator('.hero-promo').evaluate('(el)=>getComputedStyle(el).backgroundColor==="rgb(25, 26, 24)"')
+  assert 'Papai Noel' in page.locator('.hero-promo-top').inner_text() and page.locator('.hero-promo-top img').count()==0
+  assert page.locator('.hero-promo').evaluate('(el)=>getComputedStyle(el).backgroundColor==="rgb(25, 59, 50)"')
   assert page.locator('.step-card').count()==3
   assert page.locator('.step-visual img').count()==3
   assert page.locator('.step-company img').get_attribute('src')=='/oficial/assets/steps-companhia.webp'
@@ -72,14 +72,14 @@ with sync_playwright() as p:
    assert editorial['titleScroll']<=editorial['titleWidth']+1,('title text overflows its own column',width,editorial)
    assert max(editorial['titleTop'],editorial['artTop'])<min(editorial['titleBottom'],editorial['artBottom']),('not side by side',width,editorial)
    assert editorial['artBottom']<=editorial['descriptionTop'],('art collides with description',width,editorial)
-  assert page.locator('.hero-facts').inner_text().find('+50 experiências')>=0
-  assert page.locator('.black-friday-offer').count()==1
-  offer=page.locator('.black-friday-offer').inner_text()
-  assert 'BLACK FRIDAY' in offer and 'no primeiro ano' in offer and 'taxa incluída' in offer
+  assert page.locator('.hero-facts').inner_text().find('29 benefícios')>=0
+  assert page.locator('.seasonal-offer').count()==1
+  offer=page.locator('.seasonal-offer').inner_text()
+  assert 'NATAL' in offer and 'por 12 meses' in offer and 'taxa incluída' in offer
   assert 'Renovação anual' in offer and 'Condições no checkout' in offer
-  assert '97,99' not in page.locator('body').inner_text()
-  assert page.locator('.hero-price').inner_text().find('R$ 47,99')>=0
-  assert page.locator('[data-checkout]').evaluate_all("els=>els.every(a=>a.href==='https://app.appmaisum.com.br/checkout/black-friday')")
+  assert '47,99' not in page.locator('.hero-promo').inner_text()
+  assert page.locator('.hero-price').inner_text().find('R$ 97,99')>=0
+  assert page.locator('[data-checkout]').evaluate_all("els=>els.every(a=>a.href==='https://app.appmaisum.com.br/checkout/passaporte')")
   assert page.locator('img:not([loading="lazy"])').evaluate_all('(images)=>images.every(i=>i.complete && i.naturalWidth>0)'), 'missing hero image'
   assert page.locator('[data-checkout]').evaluate_all('(links)=>links.filter(a=>a.getBoundingClientRect().height>0).every(a=>a.getBoundingClientRect().height>=44)'), 'checkout touch size'
   assert page.locator('.hero-actions>a,.text-link').evaluate_all('(links)=>links.every(a=>a.getBoundingClientRect().height>=44)'), 'secondary action touch size'
@@ -104,7 +104,7 @@ with sync_playwright() as p:
    assert (f'affiliate={expected}' in href) if expected else ('affiliate=' not in href),href
    if link.get_attribute('data-checkout') is not None:
     from urllib.parse import urlparse,parse_qs
-    u=urlparse(href);assert u.netloc=='app.appmaisum.com.br' and u.path=='/checkout/black-friday'
+    u=urlparse(href);assert u.netloc=='app.appmaisum.com.br' and u.path=='/checkout/passaporte'
     assert parse_qs(u.query)==({'affiliate':[expected]} if expected else {}),href
  # Verify member navigation without requesting the real login service.
  login_requests=[]
@@ -128,10 +128,10 @@ with sync_playwright() as p:
  def checkout_intercept(route):
   checkout_requests.append(route.request.url)
   route.fulfill(status=200,content_type='text/html',body='<title>QA checkout interception</title>')
- page.route('https://app.appmaisum.com.br/checkout/black-friday**',checkout_intercept)
+ page.route('https://app.appmaisum.com.br/checkout/passaporte**',checkout_intercept)
  page.goto('http://127.0.0.1:8132/?affiliate=creator_test',wait_until='networkidle')
- page.locator('.hero-actions [data-checkout]').click();page.wait_for_url('https://app.appmaisum.com.br/checkout/black-friday**')
- assert checkout_requests==['https://app.appmaisum.com.br/checkout/black-friday?affiliate=creator_test'],checkout_requests
+ page.locator('.hero-actions [data-checkout]').click();page.wait_for_url('https://app.appmaisum.com.br/checkout/passaporte**')
+ assert checkout_requests==['https://app.appmaisum.com.br/checkout/passaporte?affiliate=creator_test'],checkout_requests
  page.goto('http://127.0.0.1:8132/',wait_until='networkidle');page.keyboard.press('Tab');assert page.locator('.skip-link').evaluate('(e)=>e===document.activeElement')
  nojs=browser.new_context(java_script_enabled=False,viewport={'width':390,'height':844});np=nojs.new_page();np.goto('http://127.0.0.1:8132/',wait_until='networkidle');assert np.locator('.hero-actions [data-checkout]').is_visible();assert np.locator('.header-account').is_visible();assert np.locator('.footer-partner').is_visible();assert np.locator('.site-header .nav-partner').is_visible();assert np.locator('.site-header .header-buy').is_visible();assert np.locator('.experience-card').count()==4;np.screenshot(path=str(OUT/'home-nojs.png'),full_page=True)
  browser.close()

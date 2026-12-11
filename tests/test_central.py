@@ -21,13 +21,14 @@ class CentralTests(unittest.TestCase):
   cls.source=(ROOT/'links/index.html').read_text();cls.doc=Document(cls.source)
   cls.links={a['data-link']:a for a in cls.doc.links if 'data-link' in a}
  def test_all_audiences_and_verified_destinations(self):
-  expected={'app':'https://app.appmaisum.com.br/login','consumer':'/experiencias','passport':'https://app.appmaisum.com.br/checkout/black-friday','register':'https://restaurante.appmaisum.com.br/cadastro'}
+  expected={'app':'https://app.appmaisum.com.br/login','consumer':'/experiencias','passport':'https://app.appmaisum.com.br/checkout/passaporte','register':'https://restaurante.appmaisum.com.br/cadastro'}
   self.assertEqual(set(self.links),set(expected)|{'influencer','support-user','support-partner'})
   for key,url in expected.items():self.assertEqual(self.links[key]['href'],url)
- def test_black_friday_offer(self):
-  self.assertIn('route passport black-friday',self.source)
-  for copy in ['BLACK FRIDAY +UM','1 ano inteiro','R$ 47,99','no primeiro ano','black-friday-3d.webp']:self.assertIn(copy,self.source)
-  self.assertNotIn('R$ 97',self.source)
+ def test_new_year_offer(self):
+  self.assertIn('route passport seasonal',self.source)
+  for copy in ['NATAL +UM','O Papai Noel do +UM chegou mais cedo.','R$ 97,99','por 12 meses','seasonal-art']:self.assertIn(copy,self.source)
+  self.assertNotIn('R$ 47,99',self.source)
+  self.assertNotIn('black-friday-3d.webp',self.source)
   self.assertNotIn('hero-host',self.source)
   self.assertNotIn('Gastronomia em Conquista',self.source)
   self.assertNotIn('passport-terms',self.source)
@@ -67,7 +68,7 @@ class CentralTests(unittest.TestCase):
   self.assertNotIn('usuário',unquote(self.source).lower())
   self.assertNotIn('usuaria',unquote(self.source).lower())
   self.assertNotIn('O que você',self.source)
- def test_legacy_sales_files_unchanged(self):
-  expected={'styles.css': '8d343d3d4ec53e22192dac92403dff2d3218ed368a22d902968a5fbde9be64a5', 'script.js': '2e52f57efc7daa958047142134f1a6e656f44415cb1e15db3cd3c3a1e1f63051', 'oferta/index.html': '5746b863cc85a8d405c833a2348d07e08a72283c964334fbb6b34c8b4dd5e816'}
+ def test_unrelated_legacy_styles_and_script_unchanged(self):
+  expected={'styles.css': '8d343d3d4ec53e22192dac92403dff2d3218ed368a22d902968a5fbde9be64a5', 'script.js': '2e52f57efc7daa958047142134f1a6e656f44415cb1e15db3cd3c3a1e1f63051'}
   for path,digest in expected.items():self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),digest,path)
 if __name__=='__main__':unittest.main()

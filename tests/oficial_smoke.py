@@ -72,7 +72,8 @@ with sync_playwright() as p:
    assert editorial['titleScroll']<=editorial['titleWidth']+1,('title text overflows its own column',width,editorial)
    assert max(editorial['titleTop'],editorial['artTop'])<min(editorial['titleBottom'],editorial['artBottom']),('not side by side',width,editorial)
    assert editorial['artBottom']<=editorial['descriptionTop'],('art collides with description',width,editorial)
-  assert page.locator('.hero-facts').inner_text().find('29 benefícios')>=0
+  assert 'Parceiros locais' in page.locator('.hero-facts').inner_text()
+  assert 'Vitória da Conquista' in page.locator('.hero-description').inner_text()
   assert page.locator('.seasonal-offer').count()==1
   offer=page.locator('.seasonal-offer').inner_text()
   assert 'NATAL' in offer and 'por 12 meses' in offer and 'taxa incluída' in offer

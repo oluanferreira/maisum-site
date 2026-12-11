@@ -11,6 +11,16 @@
       "source": "/parceiros/vitoria-da-conquista/canto-da-tati",
       "destination": "/experiencias",
       "permanent": false
+    },
+    {
+      "source": "/experiencias/template",
+      "destination": "/experiencias",
+      "permanent": true
+    },
+    {
+      "source": "/experiencias/template.html",
+      "destination": "/experiencias",
+      "permanent": true
     }
   ]
 }

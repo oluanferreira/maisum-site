@@ -88,7 +88,7 @@
 .closing .eyebrow,.closing-action>p{color:#3e200f}
 .hero-actions>.button-plain,.text-link{min-height:44px}
 
-/* Black Friday: one clearly scoped first-year price, no artificial deadline. */
+/* Annual passport: one clearly scoped first-year price, no artificial deadline. */
 .black-friday-label{display:inline-block;margin-bottom:7px;padding:4px 9px;background:#191a18;color:#faf7f2;border-radius:5px;font-size:10px;font-weight:750;letter-spacing:.7px;text-transform:uppercase}
 .hero-price>.black-friday-label{display:table}
 .black-friday-offer{background:#191a18;border-color:#383a34;color:#faf7f2;box-shadow:0 15px 0 -7px var(--paper),0 16px 0 -6px #b8b3a9}

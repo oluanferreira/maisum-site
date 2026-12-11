@@ -1,5 +1,5 @@
 // Forward only a single explicit, valid campaign affiliate to owned navigation
-// and the verified Black Friday purchase entry. Organic visits remain unassigned.
+// and the verified purchase entry (checkout slug kept pending confirmation). Organic visits remain unassigned.
 // No persistent storage, arbitrary query forwarding, or commission rules.
 (() => {
   const values = new URLSearchParams(location.search).getAll('affiliate');

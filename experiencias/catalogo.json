@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-29T18:40:00Z",
+  "updated_at": "2026-12-11T12:00:00Z",
   "city": "Vitória da Conquista",
   "state": "BA",
-  "benefit_count": 24,
-  "partner_count": 18,
+  "benefit_count": 23,
+  "partner_count": 17,
   "items": [
     {
       "id": "6e49ae8e-4f9e-4940-928a-10a535f31f05",
@@ -73,23 +73,6 @@
       ],
       "reuse_days": 365,
       "app_url": "https://app.appmaisum.com.br/share/dishes/b10ef8ac-c21f-4442-bc04-8a0262ee72f0"
-    },
-    {
-      "id": "a7cafbeb-0efa-40e3-be23-c9b421ffa8ef",
-      "partner": "Full House Espetinhos",
-      "name": "Jantinha",
-      "category": "comida",
-      "category_label": "Comida e bebida",
-      "description": "Jantinha com 02 espetinhos e acompanhamentos.",
-      "price_cents": 2990,
-      "price_label": "R$ 29,90",
-      "photo": "https://pjewtzlrqtomilpivjai.supabase.co/storage/v1/object/public/restaurant-photos/benefits/a7cafbeb-0efa-40e3-be23-c9b421ffa8ef/1781048989920.jpeg?v=1781048998384",
-      "address": "Avenida Braulino Santos, Candeias",
-      "rules": [
-        "Seg, Ter, Qua · 16:00 às 23:59"
-      ],
-      "reuse_days": 365,
-      "app_url": "https://app.appmaisum.com.br/share/dishes/a7cafbeb-0efa-40e3-be23-c9b421ffa8ef"
     },
     {
       "id": "7c459ee1-0929-4a12-9f17-6729ab3e264c",

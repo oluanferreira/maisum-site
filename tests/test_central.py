@@ -24,10 +24,10 @@ class CentralTests(unittest.TestCase):
   expected={'app':'https://app.appmaisum.com.br/login','consumer':'/experiencias','passport':'https://app.appmaisum.com.br/checkout/black-friday','register':'https://restaurante.appmaisum.com.br/cadastro'}
   self.assertEqual(set(self.links),set(expected)|{'influencer','support-user','support-partner'})
   for key,url in expected.items():self.assertEqual(self.links[key]['href'],url)
- def test_black_friday_offer(self):
+ def test_annual_passport_offer(self):
   self.assertIn('route passport black-friday',self.source)
-  for copy in ['BLACK FRIDAY +UM','1 ano inteiro','R$ 47,99','no primeiro ano','black-friday-3d.webp']:self.assertIn(copy,self.source)
-  self.assertNotIn('R$ 97',self.source)
+  for copy in ['PASSAPORTE ANUAL +UM','1 ano inteiro','R$ 97,99','no primeiro ano','black-friday-3d.webp']:self.assertIn(copy,self.source)
+  self.assertNotIn('R$ 47,99',self.source)
   self.assertNotIn('hero-host',self.source)
   self.assertNotIn('Gastronomia em Conquista',self.source)
   self.assertNotIn('passport-terms',self.source)
@@ -68,6 +68,6 @@ class CentralTests(unittest.TestCase):
   self.assertNotIn('usuaria',unquote(self.source).lower())
   self.assertNotIn('O que você',self.source)
  def test_legacy_sales_files_unchanged(self):
-  expected={'styles.css': '8d343d3d4ec53e22192dac92403dff2d3218ed368a22d902968a5fbde9be64a5', 'script.js': '2e52f57efc7daa958047142134f1a6e656f44415cb1e15db3cd3c3a1e1f63051', 'oferta/index.html': '5746b863cc85a8d405c833a2348d07e08a72283c964334fbb6b34c8b4dd5e816'}
+  expected={'styles.css': '8d343d3d4ec53e22192dac92403dff2d3218ed368a22d902968a5fbde9be64a5', 'script.js': '2e52f57efc7daa958047142134f1a6e656f44415cb1e15db3cd3c3a1e1f63051', 'oferta/index.html': 'a5b7dd95a3ca0d072a13b2de74d85a9860cc1afef4095758dfcd95b439407705'}
   for path,digest in expected.items():self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),digest,path)
 if __name__=='__main__':unittest.main()

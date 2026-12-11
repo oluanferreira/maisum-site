@@ -57,9 +57,9 @@ class ReleaseContract(unittest.TestCase):
         count = 0
         for path in PAGES:
             for tag, attrs in Document((ROOT / path).read_text()).nodes:
-                if tag == 'a' and ('data-checkout' in attrs or '/checkout/black-friday' in attrs.get('href', '')):
+                if tag == 'a' and ('data-checkout' in attrs or '/checkout/passaporte' in attrs.get('href', '')):
                     count += 1
-                    self.assertEqual(attrs['href'], 'https://app.appmaisum.com.br/checkout/black-friday')
+                    self.assertEqual(attrs['href'], 'https://app.appmaisum.com.br/checkout/passaporte')
         self.assertEqual(count, 9)
         text = (ROOT / 'index.html').read_text()
         self.assertIn('href="https://app.appmaisum.com.br/login"', text)

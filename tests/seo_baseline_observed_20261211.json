@@ -1,0 +1,482 @@
+{
+  "source_commit": "d8f004cfd604aa5e569656b00b7b643a06c550a9",
+  "source_tree": "c5dfc160826a35ec7f6cd7c813b4648126bfe3b2",
+  "source_note": "Git blob SHA-1 identifies exact V3 candidate source; HTTP observations refer to current publicly reachable pages before campaign release.",
+  "sitemap_http": [
+    {
+      "p": "/",
+      "status": 200,
+      "title": "+UM | Conquista rende mais em boa companhia",
+      "canonical": "https://appmaisum.com.br/",
+      "noindex": false,
+      "response_text_sha256": "ce93b4e1ab18e51184a3e78fead2141020f6cbc820186aa5777ad19d8010a8e1"
+    },
+    {
+      "p": "/guias",
+      "status": 200,
+      "title": "Guias +UM — 2 por 1, tours gastronômicos e experiências",
+      "canonical": "https://appmaisum.com.br/guias",
+      "noindex": false,
+      "response_text_sha256": "59d62ae96b61ac8b5e65ad7b70b8300e03c8fea286d7adffd3b3afaea453bbf1"
+    },
+    {
+      "p": "/guias/vitoria-da-conquista",
+      "status": 200,
+      "title": "O que fazer e onde comer em Vitória da Conquista — Guia +UM",
+      "canonical": "https://appmaisum.com.br/guias/vitoria-da-conquista",
+      "noindex": false,
+      "response_text_sha256": "9ca0512cc15c810966df1da854701b54af3e674f5a8d379fb240a2015f408ab3"
+    },
+    {
+      "p": "/guias/vitoria-da-conquista/o-que-fazer",
+      "status": 200,
+      "title": "O que fazer em Vitória da Conquista — experiências, comida e roteiros | +UM",
+      "canonical": "https://appmaisum.com.br/guias/vitoria-da-conquista/o-que-fazer",
+      "noindex": false,
+      "response_text_sha256": "045bf05390d6b80e09cde7b6cf0e1ef88b24e570adc8405c4dfc95359ab36c45"
+    },
+    {
+      "p": "/guias/vitoria-da-conquista/onde-comer",
+      "status": 200,
+      "title": "Onde comer em Vitória da Conquista — restaurantes e experiências | +UM",
+      "canonical": "https://appmaisum.com.br/guias/vitoria-da-conquista/onde-comer",
+      "noindex": false,
+      "response_text_sha256": "757f7557f863313892a2dcfd04a91b00e620af4dcd0da9fb5a88ad5baeba718d"
+    },
+    {
+      "p": "/guias/vitoria-da-conquista/lugares-para-casal",
+      "status": 200,
+      "title": "Lugares para casal em Vitória da Conquista — ideias para sair a dois | +UM",
+      "canonical": "https://appmaisum.com.br/guias/vitoria-da-conquista/lugares-para-casal",
+      "noindex": false,
+      "response_text_sha256": "6186a671a692be415785d8bf08eb50da751c7ca99469b2f1722d9d6d6fb77d08"
+    },
+    {
+      "p": "/guias/vitoria-da-conquista/tour-gastronomico",
+      "status": 200,
+      "title": "Tour gastronômico em Vitória da Conquista — roteiro com +UM",
+      "canonical": "https://appmaisum.com.br/guias/vitoria-da-conquista/tour-gastronomico",
+      "noindex": false,
+      "response_text_sha256": "cd983daec66abd5ef70dffef49accd1bc6fc17b4d0fb7a87a0152c576715c319"
+    },
+    {
+      "p": "/guias/vitoria-da-conquista/restaurantes-2-por-1",
+      "status": 200,
+      "title": "Restaurantes 2 por 1 em Vitória da Conquista — +UM",
+      "canonical": "https://appmaisum.com.br/guias/vitoria-da-conquista/restaurantes-2-por-1",
+      "noindex": false,
+      "response_text_sha256": "63d80f73233d05160a826836621948f0264f4c47955bebb892290eaa861cd593"
+    },
+    {
+      "p": "/guias/como-funciona-pague-1-ganhe-1",
+      "status": 200,
+      "title": "Pague 1 e ganhe 1: como funciona o benefício 2 por 1",
+      "canonical": "https://appmaisum.com.br/guias/como-funciona-pague-1-ganhe-1",
+      "noindex": false,
+      "response_text_sha256": "2ecf9152156ef56f3380e4f520a23745d27e0bb8ba16b1581426f957e2ac6e14"
+    },
+    {
+      "p": "/guias/apps-2-por-1-brasil",
+      "status": 200,
+      "title": "Apps 2 por 1 no Brasil — tours e experiências",
+      "canonical": "https://appmaisum.com.br/guias/apps-2-por-1-brasil",
+      "noindex": false,
+      "response_text_sha256": "8539d7a75bbde80b89b55d216b0ac575f83bcba440ddc0ddf2a45db1ebd00b93"
+    },
+    {
+      "p": "/guias/brasil-em-dobro-alternativas",
+      "status": 200,
+      "title": "Brasil em Dobro: como funciona e alternativas 2 por 1",
+      "canonical": "https://appmaisum.com.br/guias/brasil-em-dobro-alternativas",
+      "noindex": false,
+      "response_text_sha256": "628b6ff3e287bf30674756b2ac49ff45d83ed97db248f538866f8895258c7817"
+    },
+    {
+      "p": "/guias/compre-e-ganhe-alternativas",
+      "status": 200,
+      "title": "Compre &amp; Ganhe: como funciona e alternativas 2 por 1",
+      "canonical": "https://appmaisum.com.br/guias/compre-e-ganhe-alternativas",
+      "noindex": false,
+      "response_text_sha256": "f1dca8c7fbbcc8c927bec0f7bb3554c9947cfe08add955c0f5e8eaca9af9e0ad"
+    },
+    {
+      "p": "/parceiros/vitoria-da-conquista",
+      "status": 200,
+      "title": "Parceiros +UM em Vitória da Conquista",
+      "canonical": "https://appmaisum.com.br/parceiros/vitoria-da-conquista",
+      "noindex": false,
+      "response_text_sha256": "3740b798cf10e799a4d07aebac12733007488588006ad3554d4fb9525808741e"
+    },
+    {
+      "p": "/parceiros/vitoria-da-conquista/pizzaria-vitoria",
+      "status": 200,
+      "title": "Vitória Pizzaria / Pizzaria Vitória + pizza 2 por 1 no +UM",
+      "canonical": "https://appmaisum.com.br/parceiros/vitoria-da-conquista/pizzaria-vitoria",
+      "noindex": false,
+      "response_text_sha256": "317dcac9fad5f037ace2a47a09d49286f38cc2ed770f5ad430c82f947a6e6b9b"
+    },
+    {
+      "p": "/parceiros/vitoria-da-conquista/full-house-espetinhos",
+      "status": 200,
+      "title": "Full House Espetinhos em Vitória da Conquista + Jantinha no +UM",
+      "canonical": "https://appmaisum.com.br/parceiros/vitoria-da-conquista/full-house-espetinhos",
+      "noindex": false,
+      "response_text_sha256": "7a95e346f46760fe8617068467b1621cbc61e50ccd9005e1b460a3c57f73dbbc"
+    },
+    {
+      "p": "/parceiros/vitoria-da-conquista/espetinho-so-na-brasa",
+      "status": 200,
+      "title": "Espetinho Só na Brasa em Vitória da Conquista + Jacuba no +UM",
+      "canonical": "https://appmaisum.com.br/parceiros/vitoria-da-conquista/espetinho-so-na-brasa",
+      "noindex": false,
+      "response_text_sha256": "015fe34145f14d075d8d49476f17c6383ce83f67e1f1dfc97869dac66315e911"
+    },
+    {
+      "p": "/parceiros/vitoria-da-conquista/mp-ranch",
+      "status": 200,
+      "title": "MP Ranch & Park em Vitória da Conquista + Picanha na Moita no +UM",
+      "canonical": "https://appmaisum.com.br/parceiros/vitoria-da-conquista/mp-ranch",
+      "noindex": false,
+      "response_text_sha256": "9df38d1e3c89ff1294a4bda4bbb54e8360c4f62064de937b6fc5bbb8e8a2db3a"
+    },
+    {
+      "p": "/experiencias",
+      "status": 200,
+      "title": "Experiências +UM em Vitória da Conquista",
+      "canonical": "https://appmaisum.com.br/experiencias",
+      "noindex": false,
+      "response_text_sha256": "da0b02eb2d4519a7538dccf7e3d0fcb3ad5ede52d6fa1a429cfd0eb9e690f2d1"
+    },
+    {
+      "p": "/links",
+      "status": 200,
+      "title": "+UM | Escolha um. Ganhe +um.",
+      "canonical": "https://appmaisum.com.br/links",
+      "noindex": false,
+      "response_text_sha256": "4f96e0dc571c804c6c525a58e7b73ed5de7cd987d9db9d11b7903457899139cc"
+    }
+  ],
+  "source_pages": [
+    {
+      "path": "index.html",
+      "blob_sha1": "08081ecb58c8291118761da1b2856718656ebe53",
+      "title": "+UM | Conquista rende mais em boa companhia",
+      "schema": [
+        "\"@type\":\"Organization\"",
+        "\"@type\":\"WebSite\""
+      ],
+      "h1": "<span class=\"hero-title-line\">Pague <span>um.</span></span><span class=\"hero-title-line\">Ganhe <em>+um.</em></span>",
+      "bytes": 17251,
+      "sha256": "fc2095c4eebec8f7ab8a17fde2e7e5cf9e47f454aa289fb3817f1afa2ab80b93"
+    },
+    {
+      "path": "guias/index.html",
+      "blob_sha1": "87d37405b744756c1b2ba79d72432b92a113424d",
+      "title": "Guias +UM — 2 por 1, tours gastronômicos e experiências",
+      "schema": [
+        "\"@type\":\"WebPage\"",
+        "\"@type\":\"BreadcrumbList\"",
+        "\"@type\":\"ListItem\""
+      ],
+      "h1": "Descubra mais.<br>Gaste melhor.",
+      "bytes": 6290,
+      "sha256": "59d62ae96b61ac8b5e65ad7b70b8300e03c8fea286d7adffd3b3afaea453bbf1"
+    },
+    {
+      "path": "guias/vitoria-da-conquista/index.html",
+      "blob_sha1": "b95b9e61d1dd583b6284e18e08a4a811c8fccf63",
+      "title": "O que fazer e onde comer em Vitória da Conquista — Guia +UM",
+      "schema": [
+        "\"@type\":\"WebPage\"",
+        "\"@type\":\"BreadcrumbList\"",
+        "\"@type\":\"ListItem\"",
+        "\"@type\":\"FAQPage\"",
+        "\"@type\":\"Question\"",
+        "\"@type\":\"Answer\""
+      ],
+      "h1": "Viva Vitória da<br>Conquista em dobro.",
+      "bytes": 7092,
+      "sha256": "9ca0512cc15c810966df1da854701b54af3e674f5a8d379fb240a2015f408ab3"
+    },
+    {
+      "path": "guias/vitoria-da-conquista/o-que-fazer/index.html",
+      "blob_sha1": "2279de2729880623a912906246e3e6b2c7ecec30",
+      "title": "O que fazer em Vitória da Conquista — experiências, comida e roteiros | +UM",
+      "schema": [
+        "\"@type\":\"WebPage\"",
+        "\"@type\":\"City\"",
+        "\"@type\":\"State\"",
+        "\"@type\":\"BreadcrumbList\"",
+        "\"@type\":\"ListItem\"",
+        "\"@type\":\"FAQPage\"",
+        "\"@type\":\"Question\"",
+        "\"@type\":\"Answer\""
+      ],
+      "h1": "Viva mais da cidade,<br>sem repetir sempre o mesmo.",
+      "bytes": 7042,
+      "sha256": "045bf05390d6b80e09cde7b6cf0e1ef88b24e570adc8405c4dfc95359ab36c45"
+    },
+    {
+      "path": "guias/vitoria-da-conquista/onde-comer/index.html",
+      "blob_sha1": "ac390d7969cc2fa134cb423a8dd6acb8d22724c4",
+      "title": "Onde comer em Vitória da Conquista — restaurantes e experiências | +UM",
+      "schema": [
+        "\"@type\":\"WebPage\"",
+        "\"@type\":\"City\"",
+        "\"@type\":\"State\"",
+        "\"@type\":\"ItemList\"",
+        "\"@type\":\"ListItem\"",
+        "\"@type\":\"BreadcrumbList\"",
+        "\"@type\":\"FAQPage\"",
+        "\"@type\":\"Question\"",
+        "\"@type\":\"Answer\""
+      ],
+      "h1": "Escolha pelo sabor.<br>Descubra pela experiência.",
+      "bytes": 7469,
+      "sha256": "757f7557f863313892a2dcfd04a91b00e620af4dcd0da9fb5a88ad5baeba718d"
+    },
+    {
+      "path": "guias/vitoria-da-conquista/lugares-para-casal/index.html",
+      "blob_sha1": "d0b1a8cdc8650412be04bbfd820fd701aae185f8",
+      "title": "Lugares para casal em Vitória da Conquista — ideias para sair a dois | +UM",
+      "schema": [
+        "\"@type\":\"WebPage\"",
+        "\"@type\":\"City\"",
+        "\"@type\":\"State\"",
+        "\"@type\":\"BreadcrumbList\"",
+        "\"@type\":\"ListItem\"",
+        "\"@type\":\"FAQPage\"",
+        "\"@type\":\"Question\"",
+        "\"@type\":\"Answer\""
+      ],
+      "h1": "Dois lugares à mesa.<br>Uma experiência para lembrar.",
+      "bytes": 6300,
+      "sha256": "6186a671a692be415785d8bf08eb50da751c7ca99469b2f1722d9d6d6fb77d08"
+    },
+    {
+      "path": "guias/vitoria-da-conquista/tour-gastronomico/index.html",
+      "blob_sha1": "a2ab5faf405ea96c364380747a9c5e3675f9ad6e",
+      "title": "Tour gastronômico em Vitória da Conquista — roteiro com +UM",
+      "schema": [
+        "\"@type\":\"WebPage\"",
+        "\"@type\":\"BreadcrumbList\"",
+        "\"@type\":\"ListItem\""
+      ],
+      "h1": "Um roteiro para<br>provar a cidade.",
+      "bytes": 6474,
+      "sha256": "cd983daec66abd5ef70dffef49accd1bc6fc17b4d0fb7a87a0152c576715c319"
+    },
+    {
+      "path": "guias/vitoria-da-conquista/restaurantes-2-por-1/index.html",
+      "blob_sha1": "f78d34b3b5bda527a78acbbda051387bca32a26c",
+      "title": "Restaurantes 2 por 1 em Vitória da Conquista — +UM",
+      "schema": [
+        "\"@type\":\"WebPage\"",
+        "\"@type\":\"BreadcrumbList\"",
+        "\"@type\":\"ListItem\"",
+        "\"@type\":\"FAQPage\"",
+        "\"@type\":\"Question\"",
+        "\"@type\":\"Answer\""
+      ],
+      "h1": "Dois à mesa.<br>Um item pago.",
+      "bytes": 6314,
+      "sha256": "63d80f73233d05160a826836621948f0264f4c47955bebb892290eaa861cd593"
+    },
+    {
+      "path": "guias/como-funciona-pague-1-ganhe-1/index.html",
+      "blob_sha1": "b06c69a28d72faf35823f121a0fddf2220a2fa12",
+      "title": "Pague 1 e ganhe 1: como funciona o benefício 2 por 1",
+      "schema": [
+        "\"@type\":\"WebPage\"",
+        "\"@type\":\"BreadcrumbList\"",
+        "\"@type\":\"ListItem\""
+      ],
+      "h1": "Pague 1.<br>Ganhe +1.",
+      "bytes": 5476,
+      "sha256": "2ecf9152156ef56f3380e4f520a23745d27e0bb8ba16b1581426f957e2ac6e14"
+    },
+    {
+      "path": "guias/apps-2-por-1-brasil/index.html",
+      "blob_sha1": "f58b909d8866c75e283392d7261aa336b01a0315",
+      "title": "Apps 2 por 1 no Brasil — tours e experiências",
+      "schema": [
+        "\"@type\":\"WebPage\"",
+        "\"@type\":\"BreadcrumbList\"",
+        "\"@type\":\"ListItem\""
+      ],
+      "h1": "Apps para viver<br>experiências em dobro.",
+      "bytes": 5455,
+      "sha256": "8539d7a75bbde80b89b55d216b0ac575f83bcba440ddc0ddf2a45db1ebd00b93"
+    },
+    {
+      "path": "guias/brasil-em-dobro-alternativas/index.html",
+      "blob_sha1": "abd90885bb48e8dcc1000ae94dc14d2c94248455",
+      "title": "Brasil em Dobro: como funciona e alternativas 2 por 1",
+      "schema": [
+        "\"@type\":\"WebPage\"",
+        "\"@type\":\"BreadcrumbList\"",
+        "\"@type\":\"ListItem\""
+      ],
+      "h1": "Brasil em Dobro e<br>outras formas de viver 2 por 1.",
+      "bytes": 5906,
+      "sha256": "628b6ff3e287bf30674756b2ac49ff45d83ed97db248f538866f8895258c7817"
+    },
+    {
+      "path": "guias/compre-e-ganhe-alternativas/index.html",
+      "blob_sha1": "713ae3f71cbec1aab14f49cf0e913a858b3ace8e",
+      "title": "Compre &amp; Ganhe: como funciona e alternativas 2 por 1",
+      "schema": [
+        "\"@type\":\"WebPage\"",
+        "\"@type\":\"BreadcrumbList\"",
+        "\"@type\":\"ListItem\""
+      ],
+      "h1": "Compre & Ganhe e<br>alternativas 2 por 1.",
+      "bytes": 5709,
+      "sha256": "f1dca8c7fbbcc8c927bec0f7bb3554c9947cfe08add955c0f5e8eaca9af9e0ad"
+    },
+    {
+      "path": "parceiros/vitoria-da-conquista/index.html",
+      "blob_sha1": "dfe10fb503b472c32156cf0596ec72837757e619",
+      "title": "Parceiros +UM em Vitória da Conquista",
+      "schema": [
+        "\"@type\":\"CollectionPage\"",
+        "\"@type\":\"BreadcrumbList\"",
+        "\"@type\":\"ListItem\""
+      ],
+      "h1": "Lugares para<br>viver em dobro.",
+      "bytes": 5508,
+      "sha256": "3740b798cf10e799a4d07aebac12733007488588006ad3554d4fb9525808741e"
+    },
+    {
+      "path": "parceiros/vitoria-da-conquista/pizzaria-vitoria/index.html",
+      "blob_sha1": "15aae73448e434dce9d377f1f04ec0c056eca9ed",
+      "title": "Vitória Pizzaria / Pizzaria Vitória + pizza 2 por 1 no +UM",
+      "schema": [
+        "\"@type\":\"WebPage\"",
+        "\"@type\":\"Restaurant\"",
+        "\"@type\":\"PostalAddress\"",
+        "\"@type\":\"BreadcrumbList\"",
+        "\"@type\":\"ListItem\""
+      ],
+      "h1": "Pizzaria Vitória",
+      "bytes": 6225,
+      "sha256": "317dcac9fad5f037ace2a47a09d49286f38cc2ed770f5ad430c82f947a6e6b9b"
+    },
+    {
+      "path": "parceiros/vitoria-da-conquista/full-house-espetinhos/index.html",
+      "blob_sha1": "302b1c5928b97c15d576a0789fbaf89d9c2d75db",
+      "title": "Full House Espetinhos em Vitória da Conquista + Jantinha no +UM",
+      "schema": [
+        "\"@type\":\"WebPage\"",
+        "\"@type\":\"Restaurant\"",
+        "\"@type\":\"PostalAddress\"",
+        "\"@type\":\"BreadcrumbList\"",
+        "\"@type\":\"ListItem\""
+      ],
+      "h1": "Full House Espetinhos",
+      "bytes": 5521,
+      "sha256": "7a95e346f46760fe8617068467b1621cbc61e50ccd9005e1b460a3c57f73dbbc"
+    },
+    {
+      "path": "parceiros/vitoria-da-conquista/espetinho-so-na-brasa/index.html",
+      "blob_sha1": "eb1776b8049585cf3b6a26a8d9a6070b1957f39e",
+      "title": "Espetinho Só na Brasa em Vitória da Conquista + Jacuba no +UM",
+      "schema": [
+        "\"@type\":\"WebPage\"",
+        "\"@type\":\"Restaurant\"",
+        "\"@type\":\"PostalAddress\"",
+        "\"@type\":\"BreadcrumbList\"",
+        "\"@type\":\"ListItem\""
+      ],
+      "h1": "Espetinho Só na Brasa",
+      "bytes": 5677,
+      "sha256": "015fe34145f14d075d8d49476f17c6383ce83f67e1f1dfc97869dac66315e911"
+    },
+    {
+      "path": "parceiros/vitoria-da-conquista/mp-ranch/index.html",
+      "blob_sha1": "b40d78ad8bf23f72b4fa1e38d77eebbc273dde61",
+      "title": "MP Ranch & Park em Vitória da Conquista + Picanha na Moita no +UM",
+      "schema": [
+        "\"@type\":\"WebPage\"",
+        "\"@type\":\"Restaurant\"",
+        "\"@type\":\"PostalAddress\"",
+        "\"@type\":\"BreadcrumbList\"",
+        "\"@type\":\"ListItem\""
+      ],
+      "h1": "MP Ranch & Park",
+      "bytes": 6871,
+      "sha256": "9df38d1e3c89ff1294a4bda4bbb54e8360c4f62064de937b6fc5bbb8e8a2db3a"
+    },
+    {
+      "path": "experiencias/index.html",
+      "blob_sha1": "c9f71a734f0e8e1aba9912ff5c80d1ae151944aa",
+      "title": "Experiências +UM em Vitória da Conquista",
+      "schema": [],
+      "h1": "Experiências para<br>viver <em>em dobro.</em>",
+      "bytes": 51403,
+      "sha256": "80685dde0c7b68f01059abcfe3b2e4a253af490e6939674134cd55760d67565c"
+    },
+    {
+      "path": "links/index.html",
+      "blob_sha1": "1ae26ec3a1333c25d958cc4f99a5a04c0bac7c6a",
+      "title": "+UM | Escolha um. Ganhe +um.",
+      "schema": [],
+      "h1": "Escolha um.<br>Ganhe <em>+um.</em>",
+      "bytes": 7164,
+      "sha256": "ae6630a0e0156fe4428f97920b7fe4a688361519a09e271bc3fc865590da446b"
+    }
+  ],
+  "largest_local_assets": [
+    {
+      "path": "assets/jantinha.jpeg",
+      "bytes": 3190436,
+      "blob_sha1": "87a83b7b8d2eba9bf694e1251f1d1ff777737285"
+    },
+    {
+      "path": "oficial/assets/leo-gastronomia-v2.png",
+      "bytes": 2519573,
+      "blob_sha1": "36955f66631f479e672b522ea33352d1bb86f863"
+    },
+    {
+      "path": "links/assets/burger-cutout.png",
+      "bytes": 2391888,
+      "blob_sha1": "20c85055b6538a290d0b4dbfc249f6343438303f"
+    },
+    {
+      "path": "assets/tati-burguer.png",
+      "bytes": 2311331,
+      "blob_sha1": "ee4e24a7c36a73d27d5cda3b3726af3ab2ea89a4"
+    },
+    {
+      "path": "assets/creche-canina.jpg",
+      "bytes": 1812366,
+      "blob_sha1": "4537a79b48e2ac174b6d7e66cc67cd8a68791cf8"
+    },
+    {
+      "path": "oficial/assets/leo-gastronomia-v2.webp",
+      "bytes": 1707664,
+      "blob_sha1": "5ce013cd9875d056929c50a7b9b075eca105cde0"
+    },
+    {
+      "path": "links/assets/discover-3d.png",
+      "bytes": 1521720,
+      "blob_sha1": "a50a33f482e9089d9616c23f23b206e3fd547d2c"
+    },
+    {
+      "path": "links/assets/brand-3d.png",
+      "bytes": 1171950,
+      "blob_sha1": "872e60ad266789c880fb9f4ea0daaa5a933dccce"
+    },
+    {
+      "path": "assets/picanha.jpg",
+      "bytes": 223508,
+      "blob_sha1": "5cfd7d7593343c56d2b5a92780fce6b3031b09ef"
+    },
+    {
+      "path": "assets/peixe-frito.jpg",
+      "bytes": 205101,
+      "blob_sha1": "ddd8fd4f9d33660cbf6a1f38a2647d70118c24c2"
+    }
+  ],
+  "observed_date": "2026-12-11"
+}

@@ -1,4 +1,21 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/experiencias",
+      "destination": "https://appmaisum.com.br/experiencias",
+      "permanent": false
+    },
+    {
+      "source": "/experiencias/index",
+      "destination": "https://appmaisum.com.br/experiencias",
+      "permanent": false
+    },
+    {
+      "source": "/experiencias/catalogo.json",
+      "destination": "https://appmaisum.com.br/experiencias/catalogo.json",
+      "permanent": false
+    }
+  ]
 }

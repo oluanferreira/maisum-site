@@ -88,22 +88,22 @@
 .closing .eyebrow,.closing-action>p{color:#3e200f}
 .hero-actions>.button-plain,.text-link{min-height:44px}
 
-/* Black Friday: one clearly scoped first-year price, no artificial deadline. */
-.black-friday-label{display:inline-block;margin-bottom:7px;padding:4px 9px;background:#191a18;color:#faf7f2;border-radius:5px;font-size:10px;font-weight:750;letter-spacing:.7px;text-transform:uppercase}
-.hero-price>.black-friday-label{display:table}
-.black-friday-offer{background:#191a18;border-color:#383a34;color:#faf7f2;box-shadow:0 15px 0 -7px var(--paper),0 16px 0 -6px #b8b3a9}
-.black-friday-offer .offer-topline,.black-friday-offer .offer-bottomline{border-color:#65675d;color:#deddd6}
-.black-friday-offer .offer-topline>span:first-child{color:#ffb77f}
-.black-friday-offer .offer-symbol{color:#34372f}
-.black-friday-offer h3 em{color:#ffb77f}
-.black-friday-offer .offer-intro{position:relative;font-size:12px;line-height:1.7;color:#d4d3ca;margin-top:16px}
-.black-friday-offer .offer-price small{color:#dddcd3;font-size:11px;white-space:nowrap}
-.black-friday-offer .offer-total,.black-friday-offer .offer-total strong{color:#f3f0e9}
-.black-friday-offer .offer-terms{color:#d4d3ca;font-size:11px}
-.black-friday-offer>.button{background:#ffb77f;color:#24231f}
-.black-friday-offer>.button:hover{background:#ffcb9d}
-@media(max-width:600px){.black-friday-buy{background:#191a18f7;color:#faf7f2;border-color:#3a3c34}.black-friday-buy>div{flex:1}.black-friday-buy>div>span,.black-friday-buy>div>small{color:#deddd6}.black-friday-buy>div>small{display:block;font-size:8px;line-height:1.45;margin-top:3px;max-width:155px}.black-friday-buy>a{background:#ffb77f;color:#24231f;flex:none;font-size:10px;padding-inline:14px;gap:10px}.black-friday-offer .offer-price>strong{font-size:92px}.black-friday-offer .offer-price>span{font-size:20px}.black-friday-offer .offer-price small{font-size:10px}.site-footer{padding-bottom:140px}}
-@media(max-width:355px){.black-friday-offer .offer-price>strong{font-size:84px}.black-friday-offer .offer-price>span{font-size:18px}.black-friday-offer .offer-price small{font-size:9px}.black-friday-buy>a{padding-inline:12px}.black-friday-buy>div>span{font-size:8px}}
+/* Natal: one clearly scoped first-year price, no artificial deadline. */
+.seasonal-label{display:inline-block;margin-bottom:7px;padding:4px 9px;background:#191a18;color:#faf7f2;border-radius:5px;font-size:10px;font-weight:750;letter-spacing:.7px;text-transform:uppercase}
+.hero-price>.seasonal-label{display:table}
+.seasonal-offer{background:#191a18;border-color:#383a34;color:#faf7f2;box-shadow:0 15px 0 -7px var(--paper),0 16px 0 -6px #b8b3a9}
+.seasonal-offer .offer-topline,.seasonal-offer .offer-bottomline{border-color:#65675d;color:#deddd6}
+.seasonal-offer .offer-topline>span:first-child{color:#ffb77f}
+.seasonal-offer .offer-symbol{color:#34372f}
+.seasonal-offer h3 em{color:#ffb77f}
+.seasonal-offer .offer-intro{position:relative;font-size:12px;line-height:1.7;color:#d4d3ca;margin-top:16px}
+.seasonal-offer .offer-price small{color:#dddcd3;font-size:11px;white-space:nowrap}
+.seasonal-offer .offer-total,.seasonal-offer .offer-total strong{color:#f3f0e9}
+.seasonal-offer .offer-terms{color:#d4d3ca;font-size:11px}
+.seasonal-offer>.button{background:#ffb77f;color:#24231f}
+.seasonal-offer>.button:hover{background:#ffcb9d}
+@media(max-width:600px){.seasonal-buy{background:#191a18f7;color:#faf7f2;border-color:#3a3c34}.seasonal-buy>div{flex:1}.seasonal-buy>div>span,.seasonal-buy>div>small{color:#deddd6}.seasonal-buy>div>small{display:block;font-size:8px;line-height:1.45;margin-top:3px;max-width:155px}.seasonal-buy>a{background:#ffb77f;color:#24231f;flex:none;font-size:10px;padding-inline:14px;gap:10px}.seasonal-offer .offer-price>strong{font-size:92px}.seasonal-offer .offer-price>span{font-size:20px}.seasonal-offer .offer-price small{font-size:10px}.site-footer{padding-bottom:140px}}
+@media(max-width:355px){.seasonal-offer .offer-price>strong{font-size:84px}.seasonal-offer .offer-price>span{font-size:18px}.seasonal-offer .offer-price small{font-size:9px}.seasonal-buy>a{padding-inline:12px}.seasonal-buy>div>span{font-size:8px}}
 
 /* A proper campaign panel in the hero, using the biosite's 3D lettering. */
 .hero-promo{background:#191a18;color:#faf7f2;border:1px solid #35382f;border-radius:22px;padding:19px 23px 17px;max-width:470px;margin-top:24px;box-shadow:0 12px 28px #29241a0b}
@@ -220,9 +220,9 @@
  .hero-facts>span{font-size:10px}
  .hero-facts strong{font-size:11px}
  .hero-promo-terms{font-size:10px}
- .black-friday-buy>div>span{font-size:10px;line-height:1.4}
- .black-friday-buy>div>small{font-size:9px;line-height:1.5}
- .black-friday-offer .offer-price small{font-size:11px}
+ .seasonal-buy>div>span{font-size:10px;line-height:1.4}
+ .seasonal-buy>div>small{font-size:9px;line-height:1.5}
+ .seasonal-offer .offer-price small{font-size:11px}
  .faq-list summary{font-size:13px}
  .faq-list details>p{font-size:13px}
  .how-section .step-footnote{font-size:11px}
@@ -232,3 +232,18 @@
 /* Isa's exact affiliate landing: keep the generic composition untouched. */
 .isa-portrait-loading .hero-art-composition .hero-composition{visibility:hidden}
 .hero-art-composition .hero-composition.hero-composition-isa{clip-path:none;object-fit:contain;object-position:center}
+
+/* Natal: typography replaces seasonal Black Friday asset. */
+.hero-promo-top>p{font-size:clamp(24px,3vw,32px);line-height:1.05}.hero-promo-top>p>b{color:#ffb77f;font-weight:700}.seasonal-kicker{border:1px solid #a57a59;border-radius:11px;padding:11px;color:#ffb77f;text-align:center;font-size:10px;letter-spacing:.1em;line-height:1.6;white-space:nowrap}.hero-old-price{position:relative;margin-top:14px;font-size:12px;color:#deddd4}.hero-old-price s{font-weight:600}.hero-promo .hero-price{margin-top:4px}
+
+.hero-gift{font-size:12px;color:#deddd4;line-height:1.55;margin-top:13px}.hero-promo-top>p{font-size:clamp(20px,3vw,26px);line-height:1.12}.seasonal-kicker{color:#ffb77f}.seasonal-offer h3{font-size:clamp(36px,5vw,52px);line-height:1.04}.seasonal-offer .offer-intro{max-width:360px}
+
+/* Natal +UM: deep pine, warm brand highlight and quiet editorial typography. */
+.hero-promo,.seasonal-offer{background:#193b32;border-color:#31584b;color:#fff9ed}
+.hero-promo-top>p>em,.seasonal-kicker,.seasonal-offer h3 em,.seasonal-offer .offer-topline>span:first-child{color:#ffd1a5}
+.hero-promo-top>p>em{font-size:1em;font-family:inherit;font-style:normal;font-weight:800}
+.seasonal-kicker{border-color:#b88d67}
+.seasonal-offer .offer-symbol{color:#31584b}
+.hero-promo .hero-actions>.button,.seasonal-offer>.button,.seasonal-buy>a{background:#ffd1a5;color:#193b32}
+.hero-promo .hero-actions>.button:hover,.seasonal-offer>.button:hover{background:#ffe0c4}
+@media(max-width:600px){.seasonal-buy{background:#193b32f7;border-color:#31584b}}

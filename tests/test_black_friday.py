@@ -29,11 +29,11 @@ class NewYearContract(unittest.TestCase):
     if file!='links/index.html':required+=['Renovação anual','checkout']
     for copy in required:self.assertIn(copy.lower(),text.lower())
     self.assertRegex(text,r'97\s*,99')
-    for stale in ['R$ 47,99','Black Friday','BLACK FRIDAY']: self.assertNotIn(stale,text)
+    for stale in ['R$ 47,99','Black Friday','BLACK FRIDAY','199,90']: self.assertNotIn(stale,text)
     self.assertNotRegex(text.lower(),r'últimas vagas|vagas limitadas|tempo limitado|só hoje|somente hoje|acaba em|até meia-noite')
  def test_annual_benefits_message(self):
-  for file in ['index.html','links/index.html','experiencias/template.html']:
+  for file in ['index.html','links/index.html','experiencias/template.html','oferta/index.html']:
    text=re.sub(r'<[^>]+>',' ',(ROOT/file).read_text()).lower()
    self.assertIn('papai noel',text,file)
-   self.assertIn('199,90',text,file)
+   self.assertNotIn('199,90',text,file)
 if __name__=='__main__': unittest.main()

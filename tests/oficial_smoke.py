@@ -55,7 +55,7 @@ with sync_playwright() as p:
   assert page.locator('.hero-food-table img').evaluate('(img)=>getComputedStyle(img).objectFit==="contain"')
   assert page.locator('.hero-promo').count()==1
   assert 'Papai Noel' in page.locator('.hero-promo-top').inner_text() and page.locator('.hero-promo-top img').count()==0
-  assert page.locator('.hero-promo').evaluate('(el)=>getComputedStyle(el).backgroundColor==="rgb(25, 59, 50)"')
+  assert page.locator('.hero-promo').evaluate('(el)=>getComputedStyle(el).backgroundColor==="rgb(153, 14, 27)"')
   assert page.locator('.step-card').count()==3
   assert page.locator('.step-visual img').count()==3
   assert page.locator('.step-company img').get_attribute('src')=='/oficial/assets/steps-companhia.webp'

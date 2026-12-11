@@ -17,3 +17,20 @@
 
 .offer-card.seasonal .seasonal-old-price{color:#d7d0c4;font-size:13px;margin-top:12px}
 .offer-card.seasonal{background:#193b32;border-color:#31584b}.offer-card.seasonal .offer-label{color:#ffd1a5}.offer-card.seasonal .buy-button{background:#ffd1a5;color:#193b32}
+
+/* Natal: ornamentação em arte pronta, texto comercial em HTML. */
+.holiday-flag{position:relative;display:grid;place-items:center;isolation:isolate;overflow:hidden;width:100%;aspect-ratio:3/1;min-block-size:104px;border-radius:14px;background:#990e1b url('/links/assets/flag-natal-canva-20261211.webp') center top/100% auto no-repeat;text-align:center}
+.holiday-flag:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 30%,#990e1b33 100%)}
+.holiday-flag-title{color:#fff8eb!important;max-width:70%;margin:0!important;font-size:clamp(17px,3.1vw,25px)!important;line-height:1.12!important;font-weight:750!important;letter-spacing:-.035em!important;text-shadow:0 2px 6px #2d0508}
+.holiday-flag-title strong{font-weight:850;color:#fff9e8}
+@media(max-width:380px){.holiday-flag-title{font-size:clamp(15px,4.9vw,19px)!important;max-width:76%}}
+@media(prefers-reduced-motion:reduce){.holiday-flag,.holiday-flag:before{animation:none!important}}
+
+.passport-preview{padding:16px 18px 20px;min-height:0;background:#990e1b;color:#fff8eb;border-color:#b43b48}
+.passport-preview:before{display:none}.passport-preview .eyebrow{margin-top:12px;color:#ffe1bc}
+.passport-preview>a{border-color:#e9c19a;color:#fff8eb}.offer-card.seasonal{background:#990e1b;border-color:#b43b48}
+.offer-card.seasonal .offer-label{color:#ffe1bc}.offer-card.seasonal .buy-button{background:#ffe1bc;color:#990e1b}
+
+.passport-preview{background:#990e1b url('/links/assets/flag-natal-canva-20261211.webp') center top/100% auto no-repeat}
+.passport-preview .holiday-flag{background:none;min-block-size:104px;aspect-ratio:auto;padding-top:24px}
+.passport-preview .holiday-flag:before{display:none}

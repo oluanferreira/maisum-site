@@ -80,3 +80,23 @@
 .passport.seasonal .seasonal-art>span,.passport.seasonal .category{color:#ffd1a5}
 .passport.seasonal .route-action{background:#ffd1a5;color:#193b32;margin-top:12px}
 .passport.seasonal .seasonal-old-price{margin-top:12px}
+
+/* Natal: ornamentação em arte pronta, texto comercial em HTML. */
+.holiday-flag{position:relative;display:grid;place-items:center;isolation:isolate;overflow:hidden;width:100%;aspect-ratio:3/1;min-block-size:104px;border-radius:14px;background:#990e1b url('/links/assets/flag-natal-canva-20261211.webp') center top/100% auto no-repeat;text-align:center}
+.holiday-flag:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 30%,#990e1b33 100%)}
+.holiday-flag-title{color:#fff8eb!important;max-width:70%;margin:0!important;font-size:clamp(17px,3.1vw,25px)!important;line-height:1.12!important;font-weight:750!important;letter-spacing:-.035em!important;text-shadow:0 2px 6px #2d0508}
+.holiday-flag-title strong{font-weight:850;color:#fff9e8}
+@media(max-width:380px){.holiday-flag-title{font-size:clamp(15px,4.9vw,19px)!important;max-width:76%}}
+@media(prefers-reduced-motion:reduce){.holiday-flag,.holiday-flag:before{animation:none!important}}
+
+.passport.seasonal{background:#990e1b;border-color:#b43b48;color:#fff8eb;padding-top:17px}
+.passport.seasonal .category{color:#ffe1bc;margin-bottom:8px}
+.passport.seasonal .holiday-flag{max-width:300px;margin:0 auto 10px}
+.passport.seasonal .holiday-flag-title{font-size:clamp(17px,4.7vw,23px)!important}
+.passport.seasonal .route-copy>p{max-width:260px;margin:6px auto 0;line-height:1.45;color:#fff8ee}
+.passport.seasonal .route-action{background:#ffe1bc;color:#990e1b}
+
+.passport.seasonal{background:#990e1b url('/links/assets/flag-natal-canva-20261211.webp') center top/100% auto no-repeat}
+.passport.seasonal .holiday-flag{background:none;border-radius:0;max-width:none;min-block-size:103px;max-block-size:120px;aspect-ratio:auto;margin:4px auto 4px;padding-top:20px}
+.passport.seasonal .holiday-flag:before{display:none}.passport.seasonal .holiday-flag-title{max-width:68%;font-size:clamp(19px,5.1vw,27px)!important;line-height:1.1!important}
+.passport.seasonal .category{position:relative;margin-bottom:0;opacity:.9;font-size:9px}

@@ -26,7 +26,7 @@ class CentralTests(unittest.TestCase):
   for key,url in expected.items():self.assertEqual(self.links[key]['href'],url)
  def test_new_year_offer(self):
   self.assertIn('route passport seasonal',self.source)
-  for copy in ['NATAL +UM','O Papai Noel do +UM chegou mais cedo.','R$ 97,99','por 12 meses','seasonal-art']:self.assertIn(copy,self.source)
+  for copy in ['NATAL +UM','O Papai Noel do ','chegou mais cedo.','R$ 97,99','por 12 meses','holiday-flag']:self.assertIn(copy,self.source)
   self.assertNotIn('R$ 47,99',self.source)
   self.assertNotIn('black-friday-3d.webp',self.source)
   self.assertNotIn('hero-host',self.source)

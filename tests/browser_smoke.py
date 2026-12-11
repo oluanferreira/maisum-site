@@ -19,10 +19,10 @@ with sync_playwright() as p:
   assert page.evaluate("async()=>{const i=new Image();i.src='/links/assets/brand-3d.png';await i.decode();return i.naturalWidth>0}"), '3D artwork not loaded'
   assert page.locator('[data-link]').count()==7
   assert page.locator('.hero-host, .passport-terms').count()==0
-  assert page.locator('.seasonal-art').count()==1
+  assert page.locator('.holiday-flag').count()==1
   assert page.locator('.hero-desserts').count()==0
   assert page.locator('.hero-table').get_attribute('src')=='/oficial/assets/food-table.webp'
-  assert 'Natal' in page.locator('.seasonal-art').inner_text(), 'New Year headline missing'
+  assert 'Papai Noel' in page.locator('.holiday-flag').inner_text(), 'New Year headline missing'
   assert page.locator('.accounts').count()==0
   assert page.locator('.route-copy>p, .help-heading p:last-child').evaluate_all('(els)=>els.every(e=>parseFloat(getComputedStyle(e).fontSize)>=12)'), 'Small essential description'
   assert page.locator('.hero-description').evaluate('(e)=>parseFloat(getComputedStyle(e).fontSize)>=11.5'), 'Small hero description'

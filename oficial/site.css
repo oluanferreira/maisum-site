@@ -247,3 +247,25 @@
 .hero-promo .hero-actions>.button,.seasonal-offer>.button,.seasonal-buy>a{background:#ffd1a5;color:#193b32}
 .hero-promo .hero-actions>.button:hover,.seasonal-offer>.button:hover{background:#ffe0c4}
 @media(max-width:600px){.seasonal-buy{background:#193b32f7;border-color:#31584b}}
+
+/* Natal: ornamentação em arte pronta, texto comercial em HTML. */
+.holiday-flag{position:relative;display:grid;place-items:center;isolation:isolate;overflow:hidden;width:100%;aspect-ratio:3/1;min-block-size:104px;border-radius:14px;background:#990e1b url('/links/assets/flag-natal-canva-20261211.webp') center top/100% auto no-repeat;text-align:center}
+.holiday-flag:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 30%,#990e1b33 100%)}
+.holiday-flag-title{color:#fff8eb!important;max-width:70%;margin:0!important;font-size:clamp(17px,3.1vw,25px)!important;line-height:1.12!important;font-weight:750!important;letter-spacing:-.035em!important;text-shadow:0 2px 6px #2d0508}
+.holiday-flag-title strong{font-weight:850;color:#fff9e8}
+@media(max-width:380px){.holiday-flag-title{font-size:clamp(15px,4.9vw,19px)!important;max-width:76%}}
+@media(prefers-reduced-motion:reduce){.holiday-flag,.holiday-flag:before{animation:none!important}}
+
+.hero-promo,.seasonal-offer{background:#990e1b;border-color:#b43b48;color:#fff8ee}
+.hero-promo .holiday-flag{max-width:340px;max-block-size:170px;margin:0 auto}
+.hero-promo .hero-actions>.button,.seasonal-offer>.button,.seasonal-buy>a{background:#ffe1bc;color:#990e1b}
+.hero-promo .hero-actions>.button:hover,.seasonal-offer>.button:hover{background:#fff1da}
+.seasonal-offer h3 em,.seasonal-offer .offer-topline>span:first-child{color:#ffe1bc}.seasonal-offer .offer-symbol{color:#af3341}
+@media(max-width:600px){.hero-promo .holiday-flag{max-block-size:135px}.seasonal-buy{background:#990e1bf7;border-color:#b43b48}}
+
+/* Use the Canva export at full width, including ornaments in the corners. */
+.hero-promo{background:#990e1b url('/links/assets/flag-natal-canva-20261211.webp') center top/100% auto no-repeat;padding-top:19px}
+.hero-promo .holiday-flag{background:none;border-radius:0;max-width:none;min-block-size:104px;max-block-size:128px;aspect-ratio:auto;padding-top:17px}
+.hero-promo .holiday-flag:before{display:none}.hero-promo .holiday-flag-title{max-width:68%;font-size:clamp(19px,4.5vw,27px)!important;line-height:1.1!important}
+.hero-promo .hero-gift{color:#fff8ee;font-size:12px;line-height:1.5;margin-top:8px}
+@media(max-width:355px){.hero-promo .holiday-flag{min-block-size:93px;padding-top:12px}.hero-promo .holiday-flag-title{font-size:18px!important;max-width:76%}}

@@ -19,17 +19,17 @@ with sync_playwright() as p:
   assert page.evaluate("async()=>{const i=new Image();i.src='/links/assets/brand-3d.png';await i.decode();return i.naturalWidth>0}"), '3D artwork not loaded'
   assert page.locator('[data-link]').count()==7
   assert page.locator('.hero-host, .passport-terms').count()==0
-  assert page.locator('.black-friday-art').count()==1
+  assert page.locator('.holiday-flag').count()==1
   assert page.locator('.hero-desserts').count()==0
   assert page.locator('.hero-table').get_attribute('src')=='/oficial/assets/food-table.webp'
-  assert page.locator('.black-friday-art').evaluate('(img)=>img.complete && img.naturalWidth>0'), 'Black Friday artwork missing'
+  assert 'Papai Noel' in page.locator('.holiday-flag').inner_text(), 'New Year headline missing'
   assert page.locator('.accounts').count()==0
   assert page.locator('.route-copy>p, .help-heading p:last-child').evaluate_all('(els)=>els.every(e=>parseFloat(getComputedStyle(e).fontSize)>=12)'), 'Small essential description'
   assert page.locator('.hero-description').evaluate('(e)=>parseFloat(getComputedStyle(e).fontSize)>=11.5'), 'Small hero description'
-  assert page.locator('.passport.black-friday').count()==1
-  assert page.locator('[data-link="passport"]').get_attribute('href')=='https://app.appmaisum.com.br/checkout/black-friday'
-  assert 'R$ 47,99' in page.locator('.passport').inner_text()
-  assert 'no primeiro ano' in page.locator('.passport').inner_text()
+  assert page.locator('.passport.seasonal').count()==1
+  assert page.locator('[data-link="passport"]').get_attribute('href')=='https://app.appmaisum.com.br/checkout/passaporte'
+  assert 'R$ 97,99' in page.locator('.passport').inner_text()
+  assert 'por 12 meses' in page.locator('.passport').inner_text()
   assert page.locator('[data-link="partner-login"]').count()==0
   account=page.locator('[data-link="app"]');assert account.count()==1
   assert account.inner_text()=='Acessar minha conta'
@@ -48,7 +48,7 @@ with sync_playwright() as p:
  page=browser.new_page(viewport={'width':390,'height':844})
  page.goto('http://127.0.0.1:8124/links/?affiliate=test_creator',wait_until='networkidle')
  page.locator('[data-link="consumer"]').click();page.wait_for_url('**/experiencias/?affiliate=test_creator')
- for a in page.locator('a[href*="/checkout/black-friday"]').all():assert 'affiliate=test_creator' in a.get_attribute('href')
+ for a in page.locator('a[href*="/checkout/passaporte"]').all():assert 'affiliate=test_creator' in a.get_attribute('href')
  page.go_back();page.reload();assert 'affiliate=test_creator' in page.locator('[data-link="consumer"]').get_attribute('href')
  page.goto('http://127.0.0.1:8124/links/');page.keyboard.press('Tab');assert page.locator('.skip-link').evaluate('(e)=>e===document.activeElement');page.keyboard.press('Enter');assert page.evaluate('location.hash')=='#links'
  page.context.route('https://wa.me/**',lambda route:route.fulfill(status=200,content_type='text/html',body='<p>Intercepted for QA</p>'))
@@ -58,9 +58,9 @@ with sync_playwright() as p:
  purchase_requests=[]
  def purchase_intercept(route):
   purchase_requests.append(route.request.url);route.fulfill(status=200,content_type='text/html',body='<p>Purchase entry intercepted. No login or payment.</p>')
- page.context.route('https://app.appmaisum.com.br/checkout/black-friday**',purchase_intercept)
- page.goto('http://127.0.0.1:8124/links/?affiliate=creator_test&coupon=ignored&email=private');page.locator('[data-link="passport"]').click();page.wait_for_url('https://app.appmaisum.com.br/checkout/black-friday?affiliate=creator_test')
- assert purchase_requests==['https://app.appmaisum.com.br/checkout/black-friday?affiliate=creator_test'],purchase_requests
+ page.context.route('https://app.appmaisum.com.br/checkout/passaporte**',purchase_intercept)
+ page.goto('http://127.0.0.1:8124/links/?affiliate=creator_test&coupon=ignored&email=private');page.locator('[data-link="passport"]').click();page.wait_for_url('https://app.appmaisum.com.br/checkout/passaporte?affiliate=creator_test')
+ assert purchase_requests==['https://app.appmaisum.com.br/checkout/passaporte?affiliate=creator_test'],purchase_requests
  page.context.route('https://app.appmaisum.com.br/login',lambda route:route.fulfill(status=200,content_type='text/html',body='<p>Login navigation intercepted for QA</p>'))
  page.goto('http://127.0.0.1:8124/links/?affiliate=test_creator');page.locator('[data-link="app"]').click();page.wait_for_url('https://app.appmaisum.com.br/login')
  nojs=browser.new_context(java_script_enabled=False,viewport={'width':390,'height':844});np=nojs.new_page();np.goto('http://127.0.0.1:8124/links/');assert np.locator('[data-link]').count()==7;np.screenshot(path=str(OUT/'central-nojs.png'),full_page=True)

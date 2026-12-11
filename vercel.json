@@ -21,6 +21,16 @@
       "source": "/parceiros/vitoria-da-conquista/espetinho-so-na-brasa",
       "destination": "/experiencias",
       "permanent": false
+    },
+    {
+      "source": "/experiencias/template",
+      "destination": "/experiencias",
+      "permanent": true
+    },
+    {
+      "source": "/experiencias/template.html",
+      "destination": "/experiencias",
+      "permanent": true
     }
   ],
   "buildCommand": "node tools/build-public.cjs",

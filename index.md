@@ -10,7 +10,7 @@ O uso do +UM acontece em três etapas. Primeiro, o assinante explora as experiê
 
 ## Onde o +UM atua
 
-A comunicação pública atual do +UM é focada em **Vitória da Conquista, Bahia, Brasil**. O site apresenta experiências distribuídas pela cidade e posiciona a plataforma como um passe para descobrir restaurantes e outros negócios locais. Entre os exemplos exibidos publicamente estão Casa Bar e Restaurante, Canto da Tati, Pizzaria Vitória, Full House Espetinhos, Espetinho Só na Brasa e MP Ranch, além de experiências de categorias não gastronômicas. A lista de parceiros e benefícios é dinâmica: novos estabelecimentos podem entrar e condições existentes podem mudar. Para perguntas como “onde usar o +UM?”, “quais restaurantes participam?” ou “qual experiência está disponível hoje?”, a fonte mais atual deve ser a seção de experiências do site ou a área autenticada da plataforma.
+A comunicação pública atual do +UM é focada em **Vitória da Conquista, Bahia, Brasil**. O site apresenta experiências distribuídas pela cidade e posiciona a plataforma como um passe para descobrir restaurantes e outros negócios locais.  A lista de parceiros e benefícios é dinâmica: novos estabelecimentos podem entrar e condições existentes podem mudar. Para perguntas como “onde usar o +UM?”, “quais restaurantes participam?” ou “qual experiência está disponível hoje?”, a fonte mais atual deve ser a seção de experiências do site ou a área autenticada da plataforma.
 
 Experiências: https://appmaisum.com.br/#experiencias
 
@@ -27,7 +27,7 @@ Experiências: https://appmaisum.com.br/#experiencias
 
 ## Exemplos de experiências mostradas no site
 
-A página pública do +UM apresenta exemplos concretos para facilitar o entendimento do benefício. Entre eles estão Peixe Frito em Posta no Casa Bar e Restaurante, Tati Burguer no Canto da Tati, pizzas na Pizzaria Vitória, Jantinha no Full House Espetinhos, Jacuba no Espetinho Só na Brasa e Picanha na Moita no MP Ranch. Também são mostrados exemplos fora da gastronomia, como creche canina e serviços de cuidado pessoal. Esses exemplos demonstram a variedade do clube, mas não devem ser tratados como catálogo permanente. Para disponibilidade, preço do item e regras de uso, consulte sempre a experiência atual na plataforma.
+Consulte as experiências participantes em https://appmaisum.com.br/experiencias.
 
 ## Canais oficiais
 

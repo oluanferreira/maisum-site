@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-29T18:40:00Z",
+  "updated_at": "2026-12-11T12:41:21.623874+00:00",
   "city": "Vitória da Conquista",
   "state": "BA",
-  "benefit_count": 24,
-  "partner_count": 18,
+  "benefit_count": 18,
+  "partner_count": 15,
   "items": [
     {
       "id": "6e49ae8e-4f9e-4940-928a-10a535f31f05",
@@ -39,57 +39,6 @@
       ],
       "reuse_days": 365,
       "app_url": "https://app.appmaisum.com.br/share/dishes/2d104280-5b77-4dd2-9b2e-48a8042f5397"
-    },
-    {
-      "id": "c7a13cdb-9e76-4faf-9ea0-2975dece1ff3",
-      "partner": "Espetinho Só na Brasa",
-      "name": "Jacuba",
-      "category": "comida",
-      "category_label": "Comida e bebida",
-      "description": "Jabá, banana da terra e farofa d’água. (Serve até 3 pessoas)",
-      "price_cents": 5990,
-      "price_label": "R$ 59,90",
-      "photo": "https://pjewtzlrqtomilpivjai.supabase.co/storage/v1/object/public/restaurant-photos/benefits/c7a13cdb-9e76-4faf-9ea0-2975dece1ff3/1780946706255.jpeg?v=1780946707268",
-      "address": "Avenida Serrinha, 2842, Brasil",
-      "rules": [
-        "Dom, Seg, Qua, Qui, Sex, Sáb · 17:00 às 23:59"
-      ],
-      "reuse_days": 365,
-      "app_url": "https://app.appmaisum.com.br/share/dishes/c7a13cdb-9e76-4faf-9ea0-2975dece1ff3"
-    },
-    {
-      "id": "b10ef8ac-c21f-4442-bc04-8a0262ee72f0",
-      "partner": "Espetinho Só na Brasa",
-      "name": "Jantinha",
-      "category": "comida",
-      "category_label": "Comida e bebida",
-      "description": "02 espetos, aipim/feijão tropeiro, vinagrete, farofa de manteiga.",
-      "price_cents": 3490,
-      "price_label": "R$ 34,90",
-      "photo": "https://pjewtzlrqtomilpivjai.supabase.co/storage/v1/object/public/restaurant-photos/benefits/b10ef8ac-c21f-4442-bc04-8a0262ee72f0/1780947299962.png?v=1780947302832",
-      "address": "Avenida Serrinha, 2842, Brasil",
-      "rules": [
-        "Dom, Seg, Qua, Qui, Sex, Sáb · 17:00 às 23:59"
-      ],
-      "reuse_days": 365,
-      "app_url": "https://app.appmaisum.com.br/share/dishes/b10ef8ac-c21f-4442-bc04-8a0262ee72f0"
-    },
-    {
-      "id": "a7cafbeb-0efa-40e3-be23-c9b421ffa8ef",
-      "partner": "Full House Espetinhos",
-      "name": "Jantinha",
-      "category": "comida",
-      "category_label": "Comida e bebida",
-      "description": "Jantinha com 02 espetinhos e acompanhamentos.",
-      "price_cents": 2990,
-      "price_label": "R$ 29,90",
-      "photo": "https://pjewtzlrqtomilpivjai.supabase.co/storage/v1/object/public/restaurant-photos/benefits/a7cafbeb-0efa-40e3-be23-c9b421ffa8ef/1781048989920.jpeg?v=1781048998384",
-      "address": "Avenida Braulino Santos, Candeias",
-      "rules": [
-        "Seg, Ter, Qua · 16:00 às 23:59"
-      ],
-      "reuse_days": 365,
-      "app_url": "https://app.appmaisum.com.br/share/dishes/a7cafbeb-0efa-40e3-be23-c9b421ffa8ef"
     },
     {
       "id": "7c459ee1-0929-4a12-9f17-6729ab3e264c",
@@ -161,23 +110,6 @@
       "app_url": "https://app.appmaisum.com.br/share/dishes/5d44248b-aa5a-40a1-a01e-38da8bd31c94"
     },
     {
-      "id": "ddc835b5-ea39-4e3c-83e4-c603e6544c1e",
-      "partner": "Espetinho Só na Brasa",
-      "name": "Tilápia Frita",
-      "category": "comida",
-      "category_label": "Comida e bebida",
-      "description": "Tilápia, cebola, alface e limão. (Serve até 3 pessoas)",
-      "price_cents": 4990,
-      "price_label": "R$ 49,90",
-      "photo": "https://pjewtzlrqtomilpivjai.supabase.co/storage/v1/object/public/restaurant-photos/benefits/ddc835b5-ea39-4e3c-83e4-c603e6544c1e/1780946542719.jpeg?v=1780946543945",
-      "address": "Avenida Serrinha, 2842, Brasil",
-      "rules": [
-        "Dom, Seg, Qua, Qui, Sex, Sáb · 17:00 às 23:59"
-      ],
-      "reuse_days": 365,
-      "app_url": "https://app.appmaisum.com.br/share/dishes/ddc835b5-ea39-4e3c-83e4-c603e6544c1e"
-    },
-    {
       "id": "1b0a8db7-4bfd-42f1-ae44-d666f1d7e05d",
       "partner": "Master Cook Café & Grill",
       "name": "Self Service até 500g",
@@ -194,40 +126,6 @@
       ],
       "reuse_days": 180,
       "app_url": "https://app.appmaisum.com.br/share/dishes/1b0a8db7-4bfd-42f1-ae44-d666f1d7e05d"
-    },
-    {
-      "id": "2ea62989-738e-40e2-91bc-5ee633b99ca1",
-      "partner": "Mia Nonna",
-      "name": "La Clássica",
-      "category": "comida",
-      "category_label": "Comida e bebida",
-      "description": "Na compra de um prato, ganhe mais um!",
-      "price_cents": 1499,
-      "price_label": "R$ 14,99",
-      "photo": "https://pjewtzlrqtomilpivjai.supabase.co/storage/v1/object/public/restaurant-photos/benefits/2ea62989-738e-40e2-91bc-5ee633b99ca1/1781197081700.jpeg?v=1781197082580",
-      "address": "Praça Joaquim Correia, Centro",
-      "rules": [
-        "Qua · 11:00 às 15:00"
-      ],
-      "reuse_days": 365,
-      "app_url": "https://app.appmaisum.com.br/share/dishes/2ea62989-738e-40e2-91bc-5ee633b99ca1"
-    },
-    {
-      "id": "b143280b-79e3-4f49-ba0c-5d2b36e24d5d",
-      "partner": "Mia Nonna",
-      "name": "Nonna Brava",
-      "category": "comida",
-      "category_label": "Comida e bebida",
-      "description": "Na compra de um prato, ganhe mais um!",
-      "price_cents": 2199,
-      "price_label": "R$ 21,99",
-      "photo": "https://pjewtzlrqtomilpivjai.supabase.co/storage/v1/object/public/restaurant-photos/benefits/b143280b-79e3-4f49-ba0c-5d2b36e24d5d/1779979285203.jpg?v=1779979286182",
-      "address": "Praça Joaquim Correia, Centro",
-      "rules": [
-        "Qua · 11:00 às 15:00"
-      ],
-      "reuse_days": 365,
-      "app_url": "https://app.appmaisum.com.br/share/dishes/b143280b-79e3-4f49-ba0c-5d2b36e24d5d"
     },
     {
       "id": "73aabaea-5692-4901-a425-461ae0f41e0a",

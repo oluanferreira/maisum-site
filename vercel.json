@@ -11,6 +11,33 @@
       "source": "/parceiros/vitoria-da-conquista/canto-da-tati",
       "destination": "/experiencias",
       "permanent": false
+    },
+    {
+      "source": "/parceiros/vitoria-da-conquista/full-house-espetinhos",
+      "destination": "/experiencias",
+      "permanent": false
+    },
+    {
+      "source": "/parceiros/vitoria-da-conquista/espetinho-so-na-brasa",
+      "destination": "/experiencias",
+      "permanent": false
+    }
+  ],
+  "buildCommand": "node tools/build-public.cjs",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/catalog.js": {
+      "includeFiles": "public-pages.json"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/api/catalog?page="
+    },
+    {
+      "source": "/:page*",
+      "destination": "/api/catalog?page=:page*"
     }
   ]
 }

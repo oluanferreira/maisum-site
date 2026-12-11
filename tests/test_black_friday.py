@@ -21,15 +21,15 @@ class BlackFridayContract(unittest.TestCase):
     for u in urls:
      self.assertEqual((u.scheme,u.netloc,u.path),('https','app.appmaisum.com.br','/checkout/black-friday'))
      self.assertEqual(parse_qs(u.query),{})
- def test_single_introductory_price_and_no_fabricated_deadline(self):
+ def test_regular_annual_price_and_no_fabricated_deadline(self):
   for file in ['index.html','links/index.html','experiencias/template.html']:
    with self.subTest(file=file):
     source=(ROOT/file).read_text(); text=re.sub(r'<[^>]+>',' ',source)
-    required=['Black Friday','primeiro ano']
+    required=['primeiro ano']
     if file!='links/index.html':required+=['Renovação anual','checkout']
     for copy in required:self.assertIn(copy.lower(),text.lower())
-    self.assertRegex(text,r'47\s*,99')
-    for stale in ['R$ 97','R$ 0,99','97,99']: self.assertNotIn(stale,text)
+    self.assertRegex(text,r'97\s*,99')
+    for stale in ['R$ 47,99','47,99','Black Friday','BLACK FRIDAY']: self.assertNotIn(stale,text)
     self.assertNotRegex(text.lower(),r'últimas vagas|vagas limitadas|tempo limitado|só hoje|somente hoje|acaba em|até meia-noite')
  def test_annual_benefits_message(self):
   for file in ['index.html','links/index.html','experiencias/template.html']:

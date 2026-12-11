@@ -11,6 +11,11 @@
       "source": "/parceiros/vitoria-da-conquista/canto-da-tati",
       "destination": "/experiencias",
       "permanent": false
+    },
+    {
+      "source": "/parceiros/vitoria-da-conquista/full-house-espetinhos",
+      "destination": "/experiencias",
+      "permanent": true
     }
   ]
 }

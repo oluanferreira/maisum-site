@@ -75,10 +75,10 @@ with sync_playwright() as p:
   assert page.locator('.hero-facts').inner_text().find('+50 experiências')>=0
   assert page.locator('.black-friday-offer').count()==1
   offer=page.locator('.black-friday-offer').inner_text()
-  assert 'BLACK FRIDAY' in offer and 'no primeiro ano' in offer and 'taxa incluída' in offer
+  assert 'PASSAPORTE ANUAL' in offer and 'no primeiro ano' in offer and 'taxa incluída' in offer
   assert 'Renovação anual' in offer and 'Condições no checkout' in offer
-  assert '97,99' not in page.locator('body').inner_text()
-  assert page.locator('.hero-price').inner_text().find('R$ 47,99')>=0
+  assert '47,99' not in page.locator('body').inner_text()
+  assert page.locator('.hero-price').inner_text().find('R$ 97,99')>=0
   assert page.locator('[data-checkout]').evaluate_all("els=>els.every(a=>a.href==='https://app.appmaisum.com.br/checkout/black-friday')")
   assert page.locator('img:not([loading="lazy"])').evaluate_all('(images)=>images.every(i=>i.complete && i.naturalWidth>0)'), 'missing hero image'
   assert page.locator('[data-checkout]').evaluate_all('(links)=>links.filter(a=>a.getBoundingClientRect().height>0).every(a=>a.getBoundingClientRect().height>=44)'), 'checkout touch size'
@@ -133,6 +133,6 @@ with sync_playwright() as p:
  page.locator('.hero-actions [data-checkout]').click();page.wait_for_url('https://app.appmaisum.com.br/checkout/black-friday**')
  assert checkout_requests==['https://app.appmaisum.com.br/checkout/black-friday?affiliate=creator_test'],checkout_requests
  page.goto('http://127.0.0.1:8132/',wait_until='networkidle');page.keyboard.press('Tab');assert page.locator('.skip-link').evaluate('(e)=>e===document.activeElement')
- nojs=browser.new_context(java_script_enabled=False,viewport={'width':390,'height':844});np=nojs.new_page();np.goto('http://127.0.0.1:8132/',wait_until='networkidle');assert np.locator('.hero-actions [data-checkout]').is_visible();assert np.locator('.header-account').is_visible();assert np.locator('.footer-partner').is_visible();assert np.locator('.site-header .nav-partner').is_visible();assert np.locator('.site-header .header-buy').is_visible();assert np.locator('.experience-card').count()==4;np.screenshot(path=str(OUT/'home-nojs.png'),full_page=True)
+ nojs=browser.new_context(java_script_enabled=False,viewport={'width':390,'height':844});np=nojs.new_page();np.goto('http://127.0.0.1:8132/',wait_until='networkidle');assert np.locator('.hero-actions [data-checkout]').is_visible();assert np.locator('.header-account').is_visible();assert np.locator('.footer-partner').is_visible();assert np.locator('.site-header .nav-partner').is_visible();assert np.locator('.site-header .header-buy').is_visible();assert np.locator('.experience-card').count()==3;np.screenshot(path=str(OUT/'home-nojs.png'),full_page=True)
  browser.close()
 server.shutdown();(OUT/'results.json').write_text(json.dumps({'responsive':results,'affiliate_organic_valid_duplicate_invalid':True,'no_js_content':True,'keyboard':True,'faq':True,'three_header_accesses_visible':True,'checkout_intercepted_without_payment':True,'account_visible_and_login_intercepted':True,'partner_header_and_footer_access':True,'partner_login_intercepted':True,'no_partner_strip':True},indent=2));print('PASS: nine sizes, fonts, images, no overflow/JS errors, affiliate cases, no-JS, keyboard, FAQ, three visible header links.')

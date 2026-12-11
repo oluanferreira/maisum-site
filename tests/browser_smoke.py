@@ -28,7 +28,7 @@ with sync_playwright() as p:
   assert page.locator('.hero-description').evaluate('(e)=>parseFloat(getComputedStyle(e).fontSize)>=11.5'), 'Small hero description'
   assert page.locator('.passport.black-friday').count()==1
   assert page.locator('[data-link="passport"]').get_attribute('href')=='https://app.appmaisum.com.br/checkout/black-friday'
-  assert 'R$ 47,99' in page.locator('.passport').inner_text()
+  assert 'R$ 97,99' in page.locator('.passport').inner_text()
   assert 'no primeiro ano' in page.locator('.passport').inner_text()
   assert page.locator('[data-link="partner-login"]').count()==0
   account=page.locator('[data-link="app"]');assert account.count()==1

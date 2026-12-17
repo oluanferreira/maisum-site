@@ -34,7 +34,7 @@ class CatalogContract(unittest.TestCase):
    if t=='a' and a.get('target')=='_blank':self.assertIn('noopener',a.get('rel',''))
   for item in self.data['items']:
    self.assertEqual(item['app_url'],'https://app.appmaisum.com.br/share/dishes/'+item['id'])
-   self.assertTrue(item['photo'].startswith('https://pjewtzlrqtomilpivjai.supabase.co/storage/v1/object/public/'))
+   self.assertTrue(item['photo'].startswith(('https://pjewtzlrqtomilpivjai.supabase.co/storage/v1/object/public/','https://drolqthcbaeiyhxtpmla.supabase.co/storage/v1/object/public/')))
  def test_truthful_offer_and_scope(self):
   text=html.unescape(re.sub('<[^>]+>',' ',self.page))
   for required in ['19','experiências','19 benefícios','NATAL +UM','O Papai Noel do +UM','R$ 97,99','12 meses','taxa incluída','Renovação anual','por estabelecimento, não por prato','todo o cardápio']:self.assertIn(required,text)

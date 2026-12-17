@@ -11,15 +11,15 @@ class CatalogContract(unittest.TestCase):
  def setUpClass(cls):
   cls.page=(ROOT/'experiencias/index.html').read_text();cls.data=json.loads((ROOT/'experiencias/catalogo.json').read_text());cls.dom=Elements(cls.page)
  def test_catalog_identity_and_counts(self):
-  items=self.data['items'];self.assertEqual(len(items),18);self.assertEqual(self.data['benefit_count'],18);self.assertEqual(len({x['partner'] for x in items}),15)
-  self.assertEqual(collections.Counter(x['category'] for x in items),{'comida':18})
-  ids=[x['id'] for x in items];self.assertEqual(len(set(ids)),18)
+  items=self.data['items'];self.assertEqual(len(items),19);self.assertEqual(self.data['benefit_count'],19);self.assertEqual(len({x['partner'] for x in items}),16)
+  self.assertEqual(collections.Counter(x['category'] for x in items),{'comida':19})
+  ids=[x['id'] for x in items];self.assertEqual(len(set(ids)),19)
   for value in ids:self.assertRegex(value,r'^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$')
  def test_rendered_card_count_and_detail_anchors(self):
-  cards=[a for t,a in self.dom.nodes if t=='article' and 'experience-card' in a.get('class','').split()];self.assertEqual(len(cards),18)
+  cards=[a for t,a in self.dom.nodes if t=='article' and 'experience-card' in a.get('class','').split()];self.assertEqual(len(cards),19)
   self.assertEqual({a['data-id'] for a in cards},{x['id'] for x in self.data['items']})
   for a in cards:self.assertEqual(a['id'],'experiencia-'+a['data-id'])
-  self.assertEqual(sum(t=='details' for t,a in self.dom.nodes),22)
+  self.assertEqual(sum(t=='details' for t,a in self.dom.nodes),23)
  def test_zero_unknown_prices_not_free(self):
   unknown=0
   for item in self.data['items']:
@@ -37,9 +37,9 @@ class CatalogContract(unittest.TestCase):
    self.assertTrue(item['photo'].startswith('https://pjewtzlrqtomilpivjai.supabase.co/storage/v1/object/public/'))
  def test_truthful_offer_and_scope(self):
   text=html.unescape(re.sub('<[^>]+>',' ',self.page))
-  for required in ['18','experiências','18 benefícios','NATAL +UM','O Papai Noel do +UM','R$ 97,99','12 meses','taxa incluída','Renovação anual','por estabelecimento, não por prato','todo o cardápio']:self.assertIn(required,text)
-  self.assertNotIn('18 experiências',text)
-  self.assertIn('Informações de referência de 11/12/2026',text)
+  for required in ['19','experiências','19 benefícios','NATAL +UM','O Papai Noel do +UM','R$ 97,99','12 meses','taxa incluída','Renovação anual','por estabelecimento, não por prato','todo o cardápio']:self.assertIn(required,text)
+  self.assertNotIn('19 experiências',text)
+  self.assertIn('Informações de referência de 17/12/2026',text)
   self.assertNotIn('20 parceiros',text)
   self.assertIn('benefícios gastronômicos',text)
   self.assertIn('cadastrados',text)

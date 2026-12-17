@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T17:23:23.794207+00:00",
+ "updated_at": "2026-12-17T17:45:09.619650+00:00",
  "city": "Vitória da Conquista",
  "state": "BA",
  "benefit_count": 19,
@@ -118,7 +118,7 @@
    "description": "Leve 2, pague 1: comida a kilo até 500g.",
    "price_cents": 5000,
    "price_label": "R$ 50,00",
-   "photo": "https://parceiro.appmaisum.com.br/api/partner-promo-photo/d01d5cb9-ee79-41b6-8a73-c76701457a0d",
+   "photo": "https://drolqthcbaeiyhxtpmla.supabase.co/storage/v1/object/public/admin-dish-photos/ce42d315-efc6-4cdd-b573-b75cbd032691/d01d5cb9-ee79-41b6-8a73-c76701457a0d/402bf1f9-1741-4924-aa56-85d088caea69.jpg",
    "address": "Rua Guilhermino Novais, Recreio, 40",
    "rules": [
     "Seg, Ter, Qua, Qui, Sex · 11:40 às 12:40"

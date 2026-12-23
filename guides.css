@@ -47,3 +47,7 @@
   .guide-card{padding:34px}
   .guide-footer .guide-shell{flex-direction:row;justify-content:space-between;align-items:flex-end}
 }
+.guide-author{padding:20px 26px}
+.guide-author p{font-size:.95rem}
+.guide-related ul{display:grid;gap:8px;margin:14px 0 0;padding-left:18px;list-style:disc}
+.guide-related li{font-size:.98rem;line-height:1.6}

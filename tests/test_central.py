@@ -24,9 +24,10 @@ class CentralTests(unittest.TestCase):
   expected={'app':'https://app.appmaisum.com.br/login','consumer':'/experiencias','passport':'https://app.appmaisum.com.br/checkout/passaporte','register':'https://restaurante.appmaisum.com.br/cadastro'}
   self.assertEqual(set(self.links),set(expected)|{'influencer','support-user','support-partner'})
   for key,url in expected.items():self.assertEqual(self.links[key]['href'],url)
- def test_new_year_offer(self):
+ def test_evergreen_offer(self):
   self.assertIn('route passport seasonal',self.source)
-  for copy in ['NATAL +UM','O Papai Noel do ','chegou mais cedo.','R$ 97,99','por 12 meses','holiday-flag']:self.assertIn(copy,self.source)
+  for copy in ['EXPERIÊNCIAS EM DOBRO','Um ano inteiro','em dobro.','R$ 97,99','por 12 meses','holiday-flag']:self.assertIn(copy,self.source)
+  self.assertNotRegex(self.source.lower(),r'\bnatal\b|papai noel')
   self.assertNotIn('R$ 47,99',self.source)
   self.assertNotIn('black-friday-3d.webp',self.source)
   self.assertNotIn('hero-host',self.source)

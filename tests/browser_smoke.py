@@ -22,7 +22,9 @@ with sync_playwright() as p:
   assert page.locator('.holiday-flag').count()==1
   assert page.locator('.hero-desserts').count()==0
   assert page.locator('.hero-table').get_attribute('src')=='/oficial/assets/food-table.webp'
-  assert 'Papai Noel' in page.locator('.holiday-flag').inner_text(), 'New Year headline missing'
+  assert 'Um ano inteiro' in page.locator('.holiday-flag').inner_text(), 'Annual headline missing'
+  assert 'Papai Noel' not in page.locator('.passport').inner_text()
+  assert page.locator('.passport').evaluate('(el)=>getComputedStyle(el).backgroundImage==="none"'), 'Seasonal art remains'
   assert page.locator('.accounts').count()==0
   assert page.locator('.route-copy>p, .help-heading p:last-child').evaluate_all('(els)=>els.every(e=>parseFloat(getComputedStyle(e).fontSize)>=12)'), 'Small essential description'
   assert page.locator('.hero-description').evaluate('(e)=>parseFloat(getComputedStyle(e).fontSize)>=11.5'), 'Small hero description'

@@ -54,8 +54,10 @@ with sync_playwright() as p:
   assert page.locator('.hero-art img[src*="acai-sorvete"]').count()==0
   assert page.locator('.hero-food-table img').evaluate('(img)=>getComputedStyle(img).objectFit==="contain"')
   assert page.locator('.hero-promo').count()==1
-  assert 'Papai Noel' in page.locator('.hero-promo-top').inner_text() and page.locator('.hero-promo-top img').count()==0
-  assert page.locator('.hero-promo').evaluate('(el)=>getComputedStyle(el).backgroundColor==="rgb(153, 14, 27)"')
+  assert 'Um ano inteiro' in page.locator('.hero-promo-top').inner_text() and page.locator('.hero-promo-top img').count()==0
+  assert page.locator('.hero-promo').evaluate('(el)=>getComputedStyle(el).backgroundColor==="rgb(25, 26, 24)"')
+  assert page.locator('.hero-promo').evaluate('(el)=>getComputedStyle(el).backgroundImage==="none"'), 'Seasonal art remains'
+  assert 'Papai Noel' not in page.locator('.hero-promo').inner_text()
   assert page.locator('.step-card').count()==3
   assert page.locator('.step-visual img').count()==3
   assert page.locator('.step-company img').get_attribute('src')=='/oficial/assets/steps-companhia.webp'
@@ -76,7 +78,7 @@ with sync_playwright() as p:
   assert 'Vitória da Conquista' in page.locator('.hero-description').inner_text()
   assert page.locator('.seasonal-offer').count()==1
   offer=page.locator('.seasonal-offer').inner_text()
-  assert 'NATAL' in offer and 'por 12 meses' in offer and 'taxa incluída' in offer
+  assert 'EXPERIÊNCIAS EM DOBRO' in offer and 'por 12 meses' in offer and 'taxa incluída' in offer
   assert 'Renovação anual' in offer and 'Condições no checkout' in offer
   assert '47,99' not in page.locator('.hero-promo').inner_text()
   assert page.locator('.hero-price').inner_text().find('R$ 97,99')>=0
